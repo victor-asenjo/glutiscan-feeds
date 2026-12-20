@@ -1,0 +1,508 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-20T16:15:41.200299Z",
+ "sources": [
+  {
+   "id": "celiacos",
+   "name": "FACE (celiacos.org)",
+   "home": "https://celiacos.org/noticias/",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "celiacs-cat",
+   "name": "Celíacs de Catalunya",
+   "home": "https://celiacscatalunya.org/",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "id": "aic",
+   "name": "AIC (Italia)",
+   "home": "https://www.celiachia.it/",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "id": "coeliac-uk",
+   "name": "Coeliac UK",
+   "home": "https://www.coeliac.org.uk/",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "id": "celiac-foundation",
+   "name": "Celiac Disease Foundation",
+   "home": "https://www.celiac.org/",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "id": "fsa-uk",
+   "name": "Food Standards Agency (UK)",
+   "home": "https://www.food.gov.uk/news-alerts/search/alerts",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "id": "fda",
+   "name": "FDA (USA)",
+   "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+   "ok": true,
+   "count": 3
+  }
+ ],
+ "items": [
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/12/17/building-a-framework-for-celiac-disease-screening/",
+   "title": "Building a Framework for Celiac Disease Screening",
+   "summary": "New Consensus Publication from the Children’s Hospital Colorado Celiac Disease Screening Symposium Celiac disease affects approximately 1% of the population, yet millions of people remain undiagnosed. Because symptoms can vary…",
+   "url": "https://celiac.org/2026/12/17/building-a-framework-for-celiac-disease-screening/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-12-17T15:39:32Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/aspeceal-y-vithas-almeria-celebran-la-jornada-palabra-de-celiaco-por-un-poco-de-gluten-si-que-pasa-ii/?utm_source=rss&utm_medium=rss&utm_campaign=aspeceal-y-vithas-almeria-celebran-la-jornada-palabra-de-celiaco-por-un-poco-de-gluten-si-que-pasa-ii",
+   "title": "ASPECEAL y Vithas Almería celebran la jornada «Palabra de celiaco: por un poco de gluten sí que pasa II»",
+   "summary": "El pasado 15 de diciembre, el Hospital Vithas Almería celebró la segunda edición de su Vithas Aula Salud dedicada a la enfermedad celiaca, una iniciativa divulgativa que contó con la colaboración de la Asociación de Celiacos de Almería…",
+   "url": "https://celiacos.org/aspeceal-y-vithas-almeria-celebran-la-jornada-palabra-de-celiaco-por-un-poco-de-gluten-si-que-pasa-ii/?utm_source=rss&utm_medium=rss&utm_campaign=aspeceal-y-vithas-almeria-celebran-la-jornada-palabra-de-celiaco-por-un-poco-de-gluten-si-que-pasa-ii",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-17T11:05:09Z"
+  },
+  {
+   "id": "fda:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+   "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
+   "summary": "December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake…",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+   "source": "FDA (USA)",
+   "sourceId": "fda",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:19:00Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/el-govern-de-cataluna-aprueba-ayudas-economicas-para-las-personas-celiacas/?utm_source=rss&utm_medium=rss&utm_campaign=el-govern-de-cataluna-aprueba-ayudas-economicas-para-las-personas-celiacas",
+   "title": "El Govern de Cataluña aprueba ayudas económicas para las personas celiacas",
+   "summary": "El Govern de la Generalitat de Cataluña ha aprobado crear un sistema de ayudas destinado a compensar el sobrecoste alimentario que tienen que asumir las personas celiacas. La iniciativa tiene como objetivo contribuir a reducir la carga…",
+   "url": "https://celiacos.org/el-govern-de-cataluna-aprueba-ayudas-economicas-para-las-personas-celiacas/?utm_source=rss&utm_medium=rss&utm_campaign=el-govern-de-cataluna-aprueba-ayudas-economicas-para-las-personas-celiacas",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-16T15:57:41Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026",
+   "title": "Theakston recalls Old Peculier 5.6% beer because of undeclared wheat",
+   "summary": "Allergen: Wheat This product contains wheat making it a possible health risk for anyone with an allergy or intolerance to wheat.",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "fda:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+   "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
+   "summary": "Amy’s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to…",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+   "source": "FDA (USA)",
+   "sourceId": "fda",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-12-15T16:32:00Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/menu-navidad-brochetas-de-langostinos-pastel-de-cabracho-pato-con-tomate-mousse-de-pina/?utm_source=rss&utm_medium=rss&utm_campaign=menu-navidad-brochetas-de-langostinos-pastel-de-cabracho-pato-con-tomate-mousse-de-pina",
+   "title": "Menú Navidad: brochetas de langostinos | pastel de cabracho | pato con tomate | mousse de piña",
+   "summary": "La Navidad es una época para disfrutar de la buena gastronomía, compartir momentos especiales alrededor de la mesa y saborear platos llenos de tradición. Las personas celiacas no tenemos que renunciar a estos pequeños placeres, por eso te…",
+   "url": "https://celiacos.org/menu-navidad-brochetas-de-langostinos-pastel-de-cabracho-pato-con-tomate-mousse-de-pina/?utm_source=rss&utm_medium=rss&utm_campaign=menu-navidad-brochetas-de-langostinos-pastel-de-cabracho-pato-con-tomate-mousse-de-pina",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-15T12:27:05Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/face-celebra-sus-jornadas-de-voluntarios-y-trabajadores-2026/?utm_source=rss&utm_medium=rss&utm_campaign=face-celebra-sus-jornadas-de-voluntarios-y-trabajadores-2026",
+   "title": "FACE celebra sus Jornadas de Voluntarios y Trabajadores 2026",
+   "summary": "FACE celebró en formato online sus Jornadas de Voluntarios y Trabajadores 2026, en dos sesiones: el 24 de noviembre y el 3 de diciembre. Participaron más de 30 personas de 13 asociaciones de toda España, entre personal técnico…",
+   "url": "https://celiacos.org/face-celebra-sus-jornadas-de-voluntarios-y-trabajadores-2026/?utm_source=rss&utm_medium=rss&utm_campaign=face-celebra-sus-jornadas-de-voluntarios-y-trabajadores-2026",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-11T09:39:27Z"
+  },
+  {
+   "id": "aic:https://www.celiachia.it/dalla-spesa-alle-idee-di-menu-senza-glutine-e-i-consigli-per-evitare-le-contaminazioni-il-decalogo-di-aic-per-feste-sicure-e-inclusive/",
+   "title": "Dalla spesa alle idee di menù senza glutine e i consigli per evitare le contaminazioni: il decalogo di AIC per feste sicure e inclusive",
+   "summary": "Tra pranzi in famiglia, aperitivi e cene con gli amici, durante le festività natalizie aumentano le occasioni di incontro e, con loro, le preparazioni in cucina: piatti più elaborati, tante persone ai fornelli, più ingredienti in gioco…",
+   "url": "https://www.celiachia.it/dalla-spesa-alle-idee-di-menu-senza-glutine-e-i-consigli-per-evitare-le-contaminazioni-il-decalogo-di-aic-per-feste-sicure-e-inclusive/",
+   "source": "AIC (Italia)",
+   "sourceId": "aic",
+   "kind": "news",
+   "lang": "it",
+   "publishedAt": "2026-12-09T14:19:33Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/no-te-quedes-sin-la-loteria-de-navidad-de-la-asociacion-de-celiacos-de-murcia-acmu/?utm_source=rss&utm_medium=rss&utm_campaign=no-te-quedes-sin-la-loteria-de-navidad-de-la-asociacion-de-celiacos-de-murcia-acmu",
+   "title": "No te quedes sin la lotería de Navidad de la Asociación de Celiacos de Murcia (ACMU)",
+   "summary": "Un año más, la Asociación de Celiacos de Murcia (ACMU) pone a la venta su Lotería de Navidad. El número es el 62.705, a un precio de 23 euros (20 euros el precio del décimo + 3 euros de donativo). Se puede comprar hasta el 16 de diciembre…",
+   "url": "https://celiacos.org/no-te-quedes-sin-la-loteria-de-navidad-de-la-asociacion-de-celiacos-de-murcia-acmu/?utm_source=rss&utm_medium=rss&utm_campaign=no-te-quedes-sin-la-loteria-de-navidad-de-la-asociacion-de-celiacos-de-murcia-acmu",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-09T13:07:28Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026",
+   "title": "Cloudwater Brew Co recalls various alcohol-free drinks because of undeclared wheat (gluten)",
+   "summary": "Wheat (gluten) These products contain wheat (gluten) making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease.",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/face-se-suma-a-la-celebracion-del-ano-internacional-del-voluntariado-para-el-desarrollo-sostenible/?utm_source=rss&utm_medium=rss&utm_campaign=face-se-suma-a-la-celebracion-del-ano-internacional-del-voluntariado-para-el-desarrollo-sostenible",
+   "title": "FACE se suma a la celebración del Año Internacional del Voluntariado para el Desarrollo Sostenible",
+   "summary": "Este 5 de diciembre es el Día Internacional del Voluntariado. En 2026, la Asamblea General de las Naciones Unidas centra esta celebración en el importante papel que juegan los voluntarios y voluntarias para el desarrollo sostenible y la…",
+   "url": "https://celiacos.org/face-se-suma-a-la-celebracion-del-ano-internacional-del-voluntariado-para-el-desarrollo-sostenible/?utm_source=rss&utm_medium=rss&utm_campaign=face-se-suma-a-la-celebracion-del-ano-internacional-del-voluntariado-para-el-desarrollo-sostenible",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-04T12:30:44Z"
+  },
+  {
+   "id": "fda:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
+   "summary": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or…",
+   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "source": "FDA (USA)",
+   "sourceId": "fda",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-12-04T05:00:00Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/bases-legales-calendario-de-adviento-face-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bases-legales-calendario-de-adviento-face-2026",
+   "title": "Bases legales calendario de adviento FACE 2026",
+   "summary": "Un año más, FACE pone en marcha el calendario de adviento en colaboración con varias marcas de productos sin gluten, para sortear dos lotes por día entre socios y socias de las asociaciones que forman FACE. El calendario de adviento se…",
+   "url": "https://celiacos.org/bases-legales-calendario-de-adviento-face-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bases-legales-calendario-de-adviento-face-2026",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-01T10:27:48Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/colabora-con-la-asociacion-de-celiacos-de-las-islas-baleares-y-hazte-con-su-loteria-de-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=colabora-con-la-asociacion-de-celiacos-de-las-islas-baleares-y-hazte-con-su-loteria-de-navidad",
+   "title": "Colabora con la Asociación de Celíacos de las Islas Baleares y hazte con su Lotería de Navidad",
+   "summary": "La Asociación de Celíacos de las Islas Baleares (ACIB) tiene a la venta su lotería de Navidad para este 2026. El número a jugar es el 12.082, en participaciones con un coste de 5 euros. (Importe jugado 4’60 euros y donativo 0’40.) Se…",
+   "url": "https://celiacos.org/colabora-con-la-asociacion-de-celiacos-de-las-islas-baleares-y-hazte-con-su-loteria-de-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=colabora-con-la-asociacion-de-celiacos-de-las-islas-baleares-y-hazte-con-su-loteria-de-navidad",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-11-30T10:56:50Z"
+  },
+  {
+   "id": "aic:https://www.celiachia.it/3-dicembre-webinar-pazienti-e-famiglie/",
+   "title": "3 Dicembre – Webinar pazienti e famiglie",
+   "summary": "Il 6 novembre, a Milano, si è svolta la 14° edizione del Convegno scientifico annuale AIC, rivolto alla comunità medica e scientifica di riferimento per la celiachia: “Navigare tra età, espressioni cliniche e storia “naturale” della…",
+   "url": "https://www.celiachia.it/3-dicembre-webinar-pazienti-e-famiglie/",
+   "source": "AIC (Italia)",
+   "sourceId": "aic",
+   "kind": "news",
+   "lang": "it",
+   "publishedAt": "2026-11-25T16:38:40Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/ya-esta-disponible-el-anexo-de-productos-navidenos-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ya-esta-disponible-el-anexo-de-productos-navidenos-2026",
+   "title": "Ya está disponible el anexo de productos navideños 2026",
+   "summary": "Desde FACE un año más hemos elaborado el anexo de Navidad, con los productos de consumo navideño sin gluten que están a la venta en los diferentes establecimientos. En este anexo se incluyen tanto productos certificados bajo el Sistema de…",
+   "url": "https://celiacos.org/ya-esta-disponible-el-anexo-de-productos-navidenos-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ya-esta-disponible-el-anexo-de-productos-navidenos-2026",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-11-24T10:14:54Z"
+  },
+  {
+   "id": "celiacos:https://celiacos.org/ya-puedes-comprar-la-loteria-de-navidad-de-acegra/?utm_source=rss&utm_medium=rss&utm_campaign=ya-puedes-comprar-la-loteria-de-navidad-de-acegra",
+   "title": "Ya puedes comprar la lotería de Navidad de ACEGRA",
+   "summary": "La Asociación de Celiacos de Granada (ACEGRA) tiene a la venta Lotería de Navidad para este año. El número que se juega es el 98.952 y tiene un precio de 23 euros (20 euros el precio del décimo + 3 euros de donativo para la asociación)…",
+   "url": "https://celiacos.org/ya-puedes-comprar-la-loteria-de-navidad-de-acegra/?utm_source=rss&utm_medium=rss&utm_campaign=ya-puedes-comprar-la-loteria-de-navidad-de-acegra",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-11-23T13:25:31Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/11/20/celiac-disease-research-excellence-and-young-investigator-prizes-awarded-at-icds-2026/",
+   "title": "ISSCD-SSCD Celiac Disease Research Excellence and Young Investigator Prizes Awarded at ICDS 2026",
+   "summary": "Progress in celiac disease research depends on the continued contributions of experienced investigators and the next generation of scientists working to advance our understanding of celiac disease. The International Society…",
+   "url": "https://celiac.org/2026/11/20/celiac-disease-research-excellence-and-young-investigator-prizes-awarded-at-icds-2026/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-11-20T18:56:47Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/11/18/does-personality-affect-gluten-free-diet-adherence-in-adolescents/",
+   "title": "Does Personality Affect Gluten-Free Diet Adherence in Adolescents?",
+   "summary": "Could an adolescent’s personality influence how successfully they follow a gluten-free diet? New research suggests that certain personality traits may be associated with gluten-free diet adherence and emotional well-being among…",
+   "url": "https://celiac.org/2026/11/18/does-personality-affect-gluten-free-diet-adherence-in-adolescents/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-11-18T17:52:40Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/11/18/celiac-disease-foundation-funds-research-on-pregnancy-and-gf-diet-adherence/",
+   "title": "Celiac Disease Foundation Funds Emerging Research on Pregnancy and Gluten-Free Diet Adherence",
+   "summary": "How do women with celiac disease navigate pregnancy while managing a lifelong gluten-free diet? And what kinds of support could help improve their experiences and well-being? These are some of…",
+   "url": "https://celiac.org/2026/11/18/celiac-disease-foundation-funds-research-on-pregnancy-and-gf-diet-adherence/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-11-18T14:48:33Z"
+  },
+  {
+   "id": "aic:https://www.celiachia.it/celiachia-nuove-prospettive-di-ricerca-e-percorsi-sempre-piu-personalizzati-per-rispondere-ai-bisogni-di-ogni-fase-della-vita/",
+   "title": "Celiachia: nuove prospettive di ricerca e percorsi sempre più personalizzati per rispondere ai bisogni di ogni fase della vita",
+   "summary": "Dall’età pediatrica a quella adulta alle forme più complesse, fino alle nuove prospettive terapeutiche: al Convegno AIC la comunità scientifica si è confrontata sulla complessità e le diverse manifestazioni della celiachia. Il 3 dicembre…",
+   "url": "https://www.celiachia.it/celiachia-nuove-prospettive-di-ricerca-e-percorsi-sempre-piu-personalizzati-per-rispondere-ai-bisogni-di-ogni-fase-della-vita/",
+   "source": "AIC (Italia)",
+   "sourceId": "aic",
+   "kind": "news",
+   "lang": "it",
+   "publishedAt": "2026-11-06T13:59:13Z"
+  },
+  {
+   "id": "celiacs-cat:https://celiacscatalunya.org/blog/suplementacio-esportiva-i-celiaquia/",
+   "title": "Suplementació esportiva i celiaquia",
+   "summary": "Què pot aportar cada producte i com comprovar-ne la seguretat respecte al gluten Una persona amb malaltia celíaca pot entrenar i competir amb normalitat si segueix una dieta sense gluten equilibrada i suficient. Els suplements només tenen…",
+   "url": "https://celiacscatalunya.org/blog/suplementacio-esportiva-i-celiaquia/",
+   "source": "Celíacs de Catalunya",
+   "sourceId": "celiacs-cat",
+   "kind": "news",
+   "lang": "ca",
+   "publishedAt": "2026-10-30T09:50:05Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026",
+   "title": "PepsiCo recalls Walkers Variety Snacks Sharing Box because of undeclared wheat (gluten) on the outer box",
+   "summary": "Wheat (gluten) This product contains gluten making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease.",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-10-30T00:00:00Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
+   "title": "Update 1 – PepsiCo updates its recall of Walkers Variety Snacks Sharing Box because of undeclared wheat (gluten)",
+   "summary": "Wheat (gluten) This product contains gluten making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease.",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-10-30T00:00:00Z"
+  },
+  {
+   "id": "celiacs-cat:https://celiacscatalunya.org/blog/tinc-celiaquia-puc-comprar-aliments-a-granel/",
+   "title": "Tinc celiaquia. Puc comprar aliments a granel?",
+   "summary": "Hi ha aliments, com els llegums, l’arròs o la fruita seca natural, que no contenen gluten per naturalesa. Però la manera com s’emmagatzemen, es manipulen i es venen pot fer que entrin en contacte amb gluten. Per això, des de l’Associació…",
+   "url": "https://celiacscatalunya.org/blog/tinc-celiaquia-puc-comprar-aliments-a-granel/",
+   "source": "Celíacs de Catalunya",
+   "sourceId": "celiacs-cat",
+   "kind": "news",
+   "lang": "ca",
+   "publishedAt": "2026-10-27T10:47:08Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/10/26/how-one-inspiring-tween-is-raising-awareness-for-celiac-on-ice/",
+   "title": "Ice Skating for Change: How One Inspiring Tween is Raising Awareness for Celiac Disease on Ice",
+   "summary": "“Nothing is too little or too big since whatever you do will spread awareness and make a difference.” – Kyli B. Enable Marketing cookies to show this YouTube video. Watch…",
+   "url": "https://celiac.org/2026/10/26/how-one-inspiring-tween-is-raising-awareness-for-celiac-on-ice/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-10-26T18:35:50Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/10/26/argenx-announces-positive-top-line-results-from-phase-2-study-of-investigational-celiac-disease-treatment/",
+   "title": "argenx Announces Positive Top-Line Results from Phase 2 Study of Investigational Celiac Disease Treatment",
+   "summary": "On October 8th, 2026, argenx announced positive top-line results from the Phase 2 study of FB102, an investigational treatment for celiac disease. The findings suggest that FB102 may help protect…",
+   "url": "https://celiac.org/2026/10/26/argenx-announces-positive-top-line-results-from-phase-2-study-of-investigational-celiac-disease-treatment/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-10-26T17:37:28Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-48-2026",
+   "title": "Full On Flapjacks recalls various Flapjack products because of undeclared allergens",
+   "summary": "Almonds (nuts), Soya, Wheat (gluten) These products contain almonds, soya and wheat, making them a possible health risk for anyone with an allergy to almonds (nuts) or soya, and/or an allergy or intolerance to wheat containing gluten, or…",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-48-2026",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-10-21T00:00:00Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/10/20/new-shared-fryer-study-offers-real-world-data-for-people-with-celiac-disease/",
+   "title": "New Study Quantifies Gluten Cross-Contact Risk in Shared Fryers",
+   "summary": "Approximately 1 in 9 French fry orders exceeded the FDA’s 20 ppm gluten-free threshold, while all 43 tortilla chip samples tested below 5 ppm. LOS ANGELES, Calif., Tuesday October 20,…",
+   "url": "https://celiac.org/2026/10/20/new-shared-fryer-study-offers-real-world-data-for-people-with-celiac-disease/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-10-20T12:04:04Z"
+  },
+  {
+   "id": "aic:https://www.celiachia.it/celiachia-e-osteoporosi-un-legame-da-non-sottovalutarelappello-congiunto-di-aic-fedios-e-firmo/",
+   "title": "Celiachia e osteoporosi, un legame da non sottovalutare:l’appello congiunto di AIC, Fedios e FIRMO",
+   "summary": "Nella Giornata Mondiale dell’Osteoporosi le tre associazioni accendono i riflettori sui danni alla salute ossea derivanti da una diagnosi tardiva o da una celiachia non trattata. Osteoporosi e osteopenia interessano rispettivamente il 14%…",
+   "url": "https://www.celiachia.it/celiachia-e-osteoporosi-un-legame-da-non-sottovalutarelappello-congiunto-di-aic-fedios-e-firmo/",
+   "source": "AIC (Italia)",
+   "sourceId": "aic",
+   "kind": "news",
+   "lang": "it",
+   "publishedAt": "2026-10-19T10:02:43Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/10/15/first-tracks-biotherapeutics-announces-positive-top-line-phase-1-cohort-1-results-for-investigational-celiac-disease-treatment/",
+   "title": "First Tracks Biotherapeutics Announces Positive Top-Line Phase 1 Cohort 1 Results for Investigational Celiac Disease Treatment",
+   "summary": "On October 12th, 2026, First Tracks Biotherapeutics announced positive top-line results from Cohort 1 (gluten-challenge) of ANB033’s Phase 1b trial in celiac disease. ANB033 is an investigational injection given under the…",
+   "url": "https://celiac.org/2026/10/15/first-tracks-biotherapeutics-announces-positive-top-line-phase-1-cohort-1-results-for-investigational-celiac-disease-treatment/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-10-15T19:45:59Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-46-2026",
+   "title": "Gilbert’s Kosher Foods Limited recalls Gilbert’s Chopped Liver because gluten has been incorrectly declared on the label",
+   "summary": "This product contains wheat (gluten), making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease.",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-46-2026",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-10-15T00:00:00Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/10/14/celiac-disease-foundation-announces-inside-celiac-hosted-by-katie-lowes/",
+   "title": "Celiac Disease Foundation Announces Inside Celiac, a New Signature Podcast Hosted by Acclaimed Actress Katie Lowes",
+   "summary": "New series will bring candid conversations about diagnosis, daily life, research, and the search for treatments beyond the gluten-free diet to a global audience October 15, 2026 — Celiac disease has…",
+   "url": "https://celiac.org/2026/10/14/celiac-disease-foundation-announces-inside-celiac-hosted-by-katie-lowes/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-10-14T20:18:54Z"
+  },
+  {
+   "id": "aic:https://www.celiachia.it/screening-pediatrico-per-celiachia-e-diabete-di-tipo-1-pubblicato-in-gazzetta-ufficiale-il-decreto-attuativo-il-commento-dellassociazione-italiana-celiachia/",
+   "title": "Screening pediatrico per celiachia e diabete di tipo 1: pubblicato in Gazzetta Ufficiale il decreto attuativo. Il commento dell’Associazione Italiana Celiachia",
+   "summary": "Dopo la sperimentazione pilota che ha coinvolto oltre 5500 bambini in Lombardia, Sardegna, Marche e Campania, lo screening pediatrico per celiachia e diabete di tipo 1 si prepara a diventare realtà su tutto il territorio nazionale. Il…",
+   "url": "https://www.celiachia.it/screening-pediatrico-per-celiachia-e-diabete-di-tipo-1-pubblicato-in-gazzetta-ufficiale-il-decreto-attuativo-il-commento-dellassociazione-italiana-celiachia/",
+   "source": "AIC (Italia)",
+   "sourceId": "aic",
+   "kind": "news",
+   "lang": "it",
+   "publishedAt": "2026-10-12T13:18:55Z"
+  },
+  {
+   "id": "celiacs-cat:https://celiacscatalunya.org/blog/nous-tractaments-per-a-la-celiaquia-en-quin-punt-esta-la-recerca/",
+   "title": "Nous tractaments per a la celiaquia: en quin punt està la recerca?",
+   "summary": "Actualment, l’únic tractament segur per a la malaltia celíaca és seguir una dieta estricta sense gluten. Permet recuperar l’intestí i prevenir complicacions, però el contacte encreuat amb gluten pot provocar exposicions involuntàries…",
+   "url": "https://celiacscatalunya.org/blog/nous-tractaments-per-a-la-celiaquia-en-quin-punt-esta-la-recerca/",
+   "source": "Celíacs de Catalunya",
+   "sourceId": "celiacs-cat",
+   "kind": "news",
+   "lang": "ca",
+   "publishedAt": "2026-10-05T10:13:47Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-44-2026",
+   "title": "Lambertz recalls Lambertz Mini Spekulatius and Lambertz Christmas Tree Cookies because allergens are not declared in English on the label",
+   "summary": "Allergens: Barley and wheat (gluten), egg, hazelnut (nuts), lactose and whey (milk), lecithin (soya), lupin, nuts, peanuts and sesame. These products contain barley and wheat (gluten), hazelnuts (nuts) milk, lactose and whey (milk) and…",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-44-2026",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-10-03T00:00:00Z"
+  },
+  {
+   "id": "celiac-foundation:https://celiac.org/2026/09/30/teal-pumpkin-project/",
+   "title": "Join Us to Promote the Teal Pumpkin Project",
+   "summary": "Halloween is just around the corner, and this year the Celiac Disease Foundation is proud to partner again with our friends at FARE (Food Allergy Research & Education) to promote…",
+   "url": "https://celiac.org/2026/09/30/teal-pumpkin-project/",
+   "source": "Celiac Disease Foundation",
+   "sourceId": "celiac-foundation",
+   "kind": "news",
+   "lang": "en",
+   "publishedAt": "2026-09-30T12:08:02Z"
+  },
+  {
+   "id": "celiacs-cat:https://celiacscatalunya.org/blog/el-que-has-de-saber-de-la-civada/",
+   "title": "El que has de saber de la civada",
+   "summary": "La civada és un cereal amb nombroses propietats nutricionals. Present en l’alimentació humana des de l’antiguitat, l’Avena sativa pertany a la família de les poàcies (Poaceae) i és l’espècie més cultivada i consumida a escala mundial. Es…",
+   "url": "https://celiacscatalunya.org/blog/el-que-has-de-saber-de-la-civada/",
+   "source": "Celíacs de Catalunya",
+   "sourceId": "celiacs-cat",
+   "kind": "news",
+   "lang": "ca",
+   "publishedAt": "2026-09-04T11:35:10Z"
+  },
+  {
+   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-41-2026",
+   "title": "Waitrose & Partners recalls Waitrose Rhubarb Crumble because of undeclared oats (gluten)",
+   "summary": "Oats (gluten) This product contains gluten making it a possible health risk for anyone with an allergy or intolerance to oats or gluten, or with coeliac disease.",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-41-2026",
+   "source": "Food Standards Agency (UK)",
+   "sourceId": "fsa-uk",
+   "kind": "alert",
+   "lang": "en",
+   "publishedAt": "2026-09-03T00:00:00Z"
+  },
+  {
+   "id": "aic:https://www.celiachia.it/la-celiachia-a-scuola-le-indicazioni-di-aic-per-linclusione-e-la-sicurezza-alimentare-degli-studenti-celiaci/",
+   "title": "La celiachia a scuola: le indicazioni di AIC per l’inclusione e la sicurezza alimentare degli studenti celiaci",
+   "summary": "Dieta senza glutine, importanza della mensa come luogo di inclusione, educazione alimentare: i consigli dell’Associazione Italiana Celiachia per gli oltre 34mila studenti celiaci, le famiglie e il personale scolastico. Settembre segna il…",
+   "url": "https://www.celiachia.it/la-celiachia-a-scuola-le-indicazioni-di-aic-per-linclusione-e-la-sicurezza-alimentare-degli-studenti-celiaci/",
+   "source": "AIC (Italia)",
+   "sourceId": "aic",
+   "kind": "news",
+   "lang": "it",
+   "publishedAt": "2026-08-31T10:41:43Z"
+  }
+ ]
+}
