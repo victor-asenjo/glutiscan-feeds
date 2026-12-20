@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T06:47:05Z",
+ "generatedAt": "2026-12-20T21:13:43Z",
  "sources": [
   {
    "name": "Celíacs de Catalunya",
@@ -18,7 +18,7 @@
    "name": "Glutiscan",
    "url": "https://glutiscan.app",
    "id": "curated",
-   "count": 3
+   "count": 50
   }
  ],
  "places": [
@@ -9184,6 +9184,871 @@
    "types": [
     "Restaurant",
     "Bar"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:la-perdicion-de-su-barcelona",
+   "source": "curated",
+   "name": "La Perdición de Su",
+   "address": "Carrer de Pau Claris, 118, Barcelona",
+   "zip": "08010",
+   "phone": "+34 937 96 64 10",
+   "email": "reservas@laperdiciondesu.com",
+   "website": "https://laperdiciondesu.com/",
+   "note": "Tapas mediterráneas y cócteles; carta 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 41.3922384,
+   "lng": 2.1679794,
+   "types": [
+    "Restaurant",
+    "Bar"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:sana-locura-hortaleza-madrid",
+   "source": "curated",
+   "name": "Sana Locura Hortaleza",
+   "address": "C/ López de Hoyos, 327, Madrid",
+   "zip": "28033",
+   "phone": "+34913982748",
+   "email": null,
+   "website": "https://sanalocura.es/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 40.4643825,
+   "lng": -3.6587435,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:sana-locura-chamberi-madrid",
+   "source": "curated",
+   "name": "Sana Locura Chamberí",
+   "address": "C/ Isaac Peral, 54, Madrid",
+   "zip": "28040",
+   "phone": "+34919129559",
+   "email": null,
+   "website": "https://sanalocura.es/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 40.4407569,
+   "lng": -3.7178569,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:sana-locura-valencia",
+   "source": "curated",
+   "name": "Sana Locura Valencia",
+   "address": "C/ del Convent de Sta. Clara, 12, València",
+   "zip": "46002",
+   "phone": "+34961084684",
+   "email": null,
+   "website": "https://sanalocura.es/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 39.4683458,
+   "lng": -0.3765024,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:sana-locura-tenerife-la-laguna",
+   "source": "curated",
+   "name": "Sana Locura Tenerife",
+   "address": "C/ Obispo Rey Redondo 30, La Laguna",
+   "zip": "38201",
+   "phone": "+34922966744",
+   "email": null,
+   "website": "https://sanalocura.es/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 28.4889403,
+   "lng": -16.3170738,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:rice-me-deli-lisboa",
+   "source": "curated",
+   "name": "Rice Me Deli",
+   "address": "Avenida António Augusto Aguiar 124, Lisboa",
+   "zip": null,
+   "phone": "+351914770741",
+   "email": null,
+   "website": "https://www.riceme.pt/en",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 38.7334587,
+   "lng": -9.1529204,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:la-sajerie-paris-9e",
+   "source": "curated",
+   "name": "La Sajerie Paris 9e",
+   "address": "20 rue d'Abbeville, Paris",
+   "zip": "75009",
+   "phone": "+33950576869",
+   "email": null,
+   "website": "https://lasajerie.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.8793566,
+   "lng": 2.3490645,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:la-sajerie-paris-17e",
+   "source": "curated",
+   "name": "La Sajerie Paris 17e",
+   "address": "43 rue Poncelet, Paris",
+   "zip": "75017",
+   "phone": "+33956499234",
+   "email": null,
+   "website": "https://lasajerie.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.8802117,
+   "lng": 2.2989626,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:kapunka-montorgueil-paris",
+   "source": "curated",
+   "name": "Kapunka Montorgueil",
+   "address": "51 rue Saint-Sauveur, Paris",
+   "zip": "75002",
+   "phone": "+33149279658",
+   "email": null,
+   "website": "https://kapunkagroup.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.8662054,
+   "lng": 2.3477094,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:kapunka-batignolles-paris",
+   "source": "curated",
+   "name": "Kapunka Batignolles",
+   "address": "139 rue Cardinet, Paris",
+   "zip": "75017",
+   "phone": "+33142672216",
+   "email": null,
+   "website": "https://kapunkagroup.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.8868643,
+   "lng": 2.3132765,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:kapunka-montparnasse-paris",
+   "source": "curated",
+   "name": "Kapunka Montparnasse",
+   "address": "32 rue Delambre, Paris",
+   "zip": "75014",
+   "phone": "+33145487227",
+   "email": null,
+   "website": "https://kapunkagroup.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.8414819,
+   "lng": 2.3259117,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:noglu-basfroi-paris",
+   "source": "curated",
+   "name": "Noglu Basfroi",
+   "address": "15 rue Basfroi, Paris",
+   "zip": "75011",
+   "phone": "+33142365250",
+   "email": null,
+   "website": "https://noglu.fr/en/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.8544386,
+   "lng": 2.3796216,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:noglu-grenelle-paris",
+   "source": "curated",
+   "name": "Noglu Grenelle",
+   "address": "69 rue de Grenelle, Paris",
+   "zip": "75007",
+   "phone": "+33158901812",
+   "email": null,
+   "website": "https://noglu.fr/en/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.8551133,
+   "lng": 2.3241943,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:celiachia-food-torino",
+   "source": "curated",
+   "name": "Celiachia-Food",
+   "address": "Piazza Sofia 30/A, Torino",
+   "zip": "10154",
+   "phone": "+390112467530",
+   "email": null,
+   "website": "https://www.celiachia-food.com/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 45.0951314,
+   "lng": 7.717785,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:gluten-freex-wien",
+   "source": "curated",
+   "name": "Gluten Freex",
+   "address": "Nußdorferstraße 43, Wien",
+   "zip": "1090",
+   "phone": "+4319581933",
+   "email": null,
+   "website": "https://gluten-freex.at/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 48.2276784,
+   "lng": 16.3547822,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:libby-s-notting-hill-london",
+   "source": "curated",
+   "name": "Libby's Notting Hill",
+   "address": "61 Ledbury Road, London",
+   "zip": "W11 2AA",
+   "phone": null,
+   "email": null,
+   "website": "https://libbys.co/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 51.5141839,
+   "lng": -0.1992819,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:mariposa-baking-co-oakland",
+   "source": "curated",
+   "name": "Mariposa Baking Co.",
+   "address": "5427 Telegraph Ave, Oakland",
+   "zip": "94609",
+   "phone": "+15105950955",
+   "email": null,
+   "website": "https://www.mariposabaking.com/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 37.8397562,
+   "lng": -122.2626413,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:gluten-free-gem-portland",
+   "source": "curated",
+   "name": "Gluten Free Gem",
+   "address": "140 NE Broadway St, Portland",
+   "zip": "97232",
+   "phone": "+15032881508",
+   "email": null,
+   "website": "https://www.glutenfreegem.com/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 45.5349582,
+   "lng": -122.6638808,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:la-bastarda-centro-sevilla",
+   "source": "curated",
+   "name": "La Bastarda Centro",
+   "address": "Plaza San Francisco, 5, Sevilla",
+   "zip": "41004",
+   "phone": null,
+   "email": null,
+   "website": "https://www.labastardasevilla.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 37.3885875,
+   "lng": -5.993671,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:la-bastarda-triana-sevilla",
+   "source": "curated",
+   "name": "La Bastarda Triana",
+   "address": "Plaza Joaquín Arbide, 7, Sevilla",
+   "zip": "41010",
+   "phone": null,
+   "email": null,
+   "website": "https://www.labastardasevilla.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 37.3799814,
+   "lng": -6.004762,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:atavico-sevilla",
+   "source": "curated",
+   "name": "Atávico",
+   "address": "Avenida de la Borbolla 3, Sevilla",
+   "zip": "41004",
+   "phone": "+34854755433",
+   "email": null,
+   "website": "https://atavicorestobar.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 37.3783414,
+   "lng": -5.9834155,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:senora-pan-sevilla",
+   "source": "curated",
+   "name": "Señora Pan",
+   "address": "Calle Zaragoza, 64, Sevilla",
+   "zip": "41001",
+   "phone": "+34854737039",
+   "email": null,
+   "website": "https://senorapan.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 37.3878115,
+   "lng": -5.9959393,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:sgrano-neri-firenze",
+   "source": "curated",
+   "name": "Sgrano Neri",
+   "address": "Via dei Neri, 49, Firenze",
+   "zip": "50122",
+   "phone": "+39055219934",
+   "email": null,
+   "website": "https://www.sgranoglutenfree.it/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 43.7680902,
+   "lng": 11.2580611,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:osteria-dello-sgrano-firenze",
+   "source": "curated",
+   "name": "Osteria dello Sgrano",
+   "address": "Via dei Benci, 30, Firenze",
+   "zip": "50122",
+   "phone": "+390552260204",
+   "email": null,
+   "website": "https://www.sgranoglutenfree.it/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 43.7683414,
+   "lng": 11.2600571,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:sgrano-navigli-milano",
+   "source": "curated",
+   "name": "Sgrano Navigli",
+   "address": "Alzaia Naviglio Pavese, 2, Milano",
+   "zip": "20143",
+   "phone": "+39026185339",
+   "email": null,
+   "website": "https://www.sgranoglutenfree.it/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 45.452089,
+   "lng": 9.1776786,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:ristorante-quinoa-firenze",
+   "source": "curated",
+   "name": "Ristorante Quinoa",
+   "address": "Vicolo di Santa Maria Maggiore 1, Firenze",
+   "zip": "50123",
+   "phone": "+39055290876",
+   "email": null,
+   "website": "https://www.ristorantequinoa.it/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 43.7731556,
+   "lng": 11.2531785,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:risotteria-melotti-firenze",
+   "source": "curated",
+   "name": "Risotteria Melotti",
+   "address": "Via dei Servi 65, Firenze",
+   "zip": "50122",
+   "phone": "+390552396188",
+   "email": null,
+   "website": "https://www.risotteriamelottifirenze.it/",
+   "note": "Risottos y cocina de arroz 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 43.7752019,
+   "lng": 11.2590466,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:glufree-bakery-milano",
+   "source": "curated",
+   "name": "GluFree Bakery",
+   "address": "Via Curtatone, 6, Milano",
+   "zip": "20122",
+   "phone": "+390254019723",
+   "email": null,
+   "website": "https://www.glufreebakery.it/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 45.4564653,
+   "lng": 9.2022578,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:linfa-milano",
+   "source": "curated",
+   "name": "Linfa Milano",
+   "address": "Piazza Cavour 3, Milano",
+   "zip": "20121",
+   "phone": "+393405813312",
+   "email": null,
+   "website": "https://linfamilano.com/",
+   "note": "Cocina 100 % vegetal y 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 45.4728804,
+   "lng": 9.1948803,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:niche-london",
+   "source": "curated",
+   "name": "Niche",
+   "address": "197 Rosebery Avenue, London",
+   "zip": "EC1R 4TJ",
+   "phone": "+442078375048",
+   "email": null,
+   "website": "https://www.nichefoodanddrink.com/",
+   "note": "Restaurante 100 % sin gluten acreditado por Coeliac UK, según el propio local. Confirma al llegar.",
+   "lat": 51.529797,
+   "lng": -0.105673,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:glas-dublin",
+   "source": "curated",
+   "name": "Glas",
+   "address": "15 Chatham Street, Dublin",
+   "zip": null,
+   "phone": "+35316724534",
+   "email": null,
+   "website": "https://glasrestaurant.ie/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 53.3409927,
+   "lng": -6.2619538,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:easypeasy-berlin",
+   "source": "curated",
+   "name": "EasyPeasy",
+   "address": "Wichertstraße 33a, Berlin",
+   "zip": "10439",
+   "phone": "+493080406015",
+   "email": null,
+   "website": "https://www.easypeasyberlin.de/",
+   "note": "Cafetería 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 52.5469035,
+   "lng": 13.4244633,
+   "types": [
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:the-crazy-little-greek-berlin",
+   "source": "curated",
+   "name": "The Crazy Little Greek",
+   "address": "Koppenplatz 1, Berlin",
+   "zip": "10115",
+   "phone": "+493047064142",
+   "email": null,
+   "website": "https://thecrazylittlegreek.de/",
+   "note": "Cocina griega 100 % vegana y 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 52.5275065,
+   "lng": 13.3980924,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:oshione-berlin",
+   "source": "curated",
+   "name": "Oshione",
+   "address": "Katzbachstraße 25, Berlin",
+   "zip": "10965",
+   "phone": null,
+   "email": null,
+   "website": "https://oshione.de/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 52.4860242,
+   "lng": 13.3763819,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:craft-coffee-pastry-amsterdam",
+   "source": "curated",
+   "name": "Craft Coffee & Pastry",
+   "address": "Gerard Doustraat 103A, Amsterdam",
+   "zip": "1073 VS",
+   "phone": "+31208465586",
+   "email": null,
+   "website": "https://www.craft-amsterdam.nl/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 52.3561421,
+   "lng": 4.893481,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:free-gluten-free-bakery-budapest",
+   "source": "curated",
+   "name": "Free! Gluten Free Bakery",
+   "address": "Lázár utca 4, Budapest",
+   "zip": "1065",
+   "phone": "+36301755510",
+   "email": null,
+   "website": "https://www.freepekseg.hu/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 47.5022778,
+   "lng": 19.0560988,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:fittnass-budapest",
+   "source": "curated",
+   "name": "Fittnass",
+   "address": "Zichy Jenő utca 43, Budapest",
+   "zip": "1066",
+   "phone": "+36309074214",
+   "email": null,
+   "website": "https://fittnass.hu/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 47.5057634,
+   "lng": 19.0594247,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:tunder-manna-budapest",
+   "source": "curated",
+   "name": "Tündér Manna",
+   "address": "Pesti út 41/C, Budapest",
+   "zip": null,
+   "phone": "+36304394138",
+   "email": null,
+   "website": "https://tundermanna.hu/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 47.4824615,
+   "lng": 19.2410158,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:kea-bageri-bromma",
+   "source": "curated",
+   "name": "Kea Bageri",
+   "address": "Skaldevägen 59, Bromma",
+   "zip": null,
+   "phone": null,
+   "email": null,
+   "website": "https://www.keabageri.se/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 59.3280696,
+   "lng": 17.9359636,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:zapiekane-gluten-free-bistro-krakow",
+   "source": "curated",
+   "name": "Zapiekane Gluten Free Bistro",
+   "address": "Koletek 7, Kraków",
+   "zip": "31-069",
+   "phone": "+48790764508",
+   "email": null,
+   "website": "https://zapiekanebistro.pl/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 50.0522927,
+   "lng": 19.9390076,
+   "types": [
+    "Restaurant",
+    "Pizzeria"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:bunner-s-bakeshop-toronto",
+   "source": "curated",
+   "name": "Bunner's Bakeshop",
+   "address": "244 Augusta Avenue, Toronto",
+   "zip": "M5T 2L7",
+   "phone": "+16473502975",
+   "email": null,
+   "website": "https://bunners.ca/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 43.6555183,
+   "lng": -79.4026076,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:senza-gluten-new-york",
+   "source": "curated",
+   "name": "Senza Gluten",
+   "address": "206 Sullivan Street, New York",
+   "zip": "10012",
+   "phone": "+12124757775",
+   "email": null,
+   "website": "https://senzaglutennyc.com/",
+   "note": "Restaurante con cocina 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 40.7290193,
+   "lng": -74.0003692,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:modern-bread-bagel-new-york",
+   "source": "curated",
+   "name": "Modern Bread & Bagel",
+   "address": "472 Columbus Avenue, New York",
+   "zip": "10024",
+   "phone": "+16467752985",
+   "email": null,
+   "website": "https://www.modernbreadandbagel.com/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 40.7843953,
+   "lng": -73.9739495,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:wholegreen-bakery-sydney",
+   "source": "curated",
+   "name": "Wholegreen Bakery",
+   "address": "257 Clarence Street, Sydney",
+   "zip": "2000",
+   "phone": "+61292863963",
+   "email": null,
+   "website": "https://wholegreenbakery.com.au/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": -33.8716541,
+   "lng": 151.2053983,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:gluten-free-t-s-kitchen-roppongi-tokyo",
+   "source": "curated",
+   "name": "Gluten Free T's Kitchen Roppongi",
+   "address": "7-8-5 Roppongi, Minato",
+   "zip": "106-0032",
+   "phone": "+81368747719",
+   "email": null,
+   "website": "https://glutenfree.co.jp/",
+   "note": "Todos los platos y bebidas sin trigo, cebada ni centeno, según el propio local. Confirma al llegar.",
+   "lat": 35.665016,
+   "lng": 139.729675,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:gluten-free-t-s-kitchen-harajuku-tokyo",
+   "source": "curated",
+   "name": "Gluten Free T's Kitchen Harajuku",
+   "address": "4-28-14 Jingumae, Shibuya",
+   "zip": "150-0001",
+   "phone": "+81368129222",
+   "email": null,
+   "website": "https://glutenfree.co.jp/",
+   "note": "Todos los platos y bebidas sin trigo, cebada ni centeno, según el propio local. Confirma al llegar.",
+   "lat": 35.668465,
+   "lng": 139.706696,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:comme-n-gluten-free-tokyo",
+   "source": "curated",
+   "name": "Comme'N Gluten Free",
+   "address": "7-19-12 Okusawa, Setagaya",
+   "zip": "158-0083",
+   "phone": null,
+   "email": null,
+   "website": "https://commen.jp/glutenfree/",
+   "note": "Obrador y tienda 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 35.605618,
+   "lng": 139.662003,
+   "types": [
+    "Bakery"
    ],
    "accredited": false,
    "level": "careful"
