@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T06:47:01.238160Z",
+ "generatedAt": "2026-12-21T12:47:01.594610Z",
  "sources": [
   {
    "id": "celiacos",
@@ -53,6 +53,17 @@
   }
  ],
  "items": [
+  {
+   "id": "celiacos:https://celiacos.org/ya-esta-disponible-la-revista-mazorca-86/?utm_source=rss&utm_medium=rss&utm_campaign=ya-esta-disponible-la-revista-mazorca-86",
+   "title": "Ya está disponible la revista Mazorca 86",
+   "summary": "Ya tienes disponible el número 86 de la revista Mazorca. En esta edición de Navidad dedicamos un artículo a los dulces navideños sin gluten y también hablamos del estrés financiero que sufren las personas celiacas especialmente en esta…",
+   "url": "https://celiacos.org/ya-esta-disponible-la-revista-mazorca-86/?utm_source=rss&utm_medium=rss&utm_campaign=ya-esta-disponible-la-revista-mazorca-86",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-21T10:14:11Z"
+  },
   {
    "id": "celiac-foundation:https://celiac.org/2026/12/17/building-a-framework-for-celiac-disease-screening/",
    "title": "Building a Framework for Celiac Disease Screening",
@@ -239,17 +250,6 @@
    "kind": "news",
    "lang": "es",
    "publishedAt": "2026-11-24T10:14:54Z"
-  },
-  {
-   "id": "celiacos:https://celiacos.org/ya-puedes-comprar-la-loteria-de-navidad-de-acegra/?utm_source=rss&utm_medium=rss&utm_campaign=ya-puedes-comprar-la-loteria-de-navidad-de-acegra",
-   "title": "Ya puedes comprar la lotería de Navidad de ACEGRA",
-   "summary": "La Asociación de Celiacos de Granada (ACEGRA) tiene a la venta Lotería de Navidad para este año. El número que se juega es el 98.952 y tiene un precio de 23 euros (20 euros el precio del décimo + 3 euros de donativo para la asociación)…",
-   "url": "https://celiacos.org/ya-puedes-comprar-la-loteria-de-navidad-de-acegra/?utm_source=rss&utm_medium=rss&utm_campaign=ya-puedes-comprar-la-loteria-de-navidad-de-acegra",
-   "source": "FACE (celiacos.org)",
-   "sourceId": "celiacos",
-   "kind": "news",
-   "lang": "es",
-   "publishedAt": "2026-11-23T13:25:31Z"
   },
   {
    "id": "celiac-foundation:https://celiac.org/2026/11/20/celiac-disease-research-excellence-and-young-investigator-prizes-awarded-at-icds-2026/",
