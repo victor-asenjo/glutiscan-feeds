@@ -1,76 +1,76 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T10:46:29Z",
+ "generatedAt": "2026-12-23T12:47:01Z",
  "sources": [
   {
    "name": "Celíacs de Catalunya",
    "url": "https://celiacscatalunya.org/es/establecimientos-acreditados/",
    "id": "celiacscatalunya",
    "count": 537,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "FACE (Federación de Asociaciones de Celíacos de España)",
    "url": "https://celiacos.org/que-hacemos/face-restauracion-sin-gluten/restaurantes-2/",
    "id": "face",
    "count": 33,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "Glutiscan",
    "url": "https://glutiscan.app",
    "id": "curated",
    "count": 43,
-   "updatedAt": "2026-12-22T10:46:29Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "Coeliac UK",
    "url": "https://www.coeliac.org.uk/gluten-free-accredited-venues/",
    "id": "coeliacuk",
    "count": 845,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "Gluten-Free Food Program (GF Finder)",
    "url": "https://gf-finder.com/gluten-free-restaurants/",
    "id": "gffp",
    "count": 21,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "Asociación de Celiacos y Sensibles al Gluten",
    "url": "https://www.asociaciondeceliacos.org/establecimientos/",
    "id": "acsg",
    "count": 6726,
-   "updatedAt": "2026-12-22T10:46:29Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "National Celiac Association",
    "url": "https://nationalceliac.org/restaurants-dining-out/",
    "id": "nca",
    "count": 100,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "Cœliaque Québec",
    "url": "https://www.coeliaque.quebec/fr/manger-a-lexterieur",
    "id": "quebec",
    "count": 3,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "Кухня без глютена",
    "url": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
    "id": "russia",
    "count": 8,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   },
   {
    "name": "ACELBRA Joinville",
    "url": "https://acelbrajoinville.com.br/onde-comer-e-comprar/",
    "id": "joinville",
    "count": 22,
-   "updatedAt": "2026-12-22T10:08:54Z"
+   "updatedAt": "2026-12-23T12:47:01Z"
   }
  ],
  "places": [
@@ -20457,660 +20457,6 @@
    "accredited": true
   },
   {
-   "id": "nca:3897",
-   "source": "nca",
-   "name": "Holistic Homestead Homestead Kitchen",
-   "address": "2396 250th Avenue Brook Park, MN 55007",
-   "website": "https://nationalceliac.org/directory/listing/holistic-homestead-homestead-kitchen",
-   "lat": 45.948677,
-   "lng": -93.229276,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3887",
-   "source": "nca",
-   "name": "Confection Connection",
-   "address": "28 Lake St Owego, New York 13827-1692",
-   "website": "https://nationalceliac.org/directory/listing/confection-connection",
-   "lat": 42.103356,
-   "lng": -76.263675,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3820",
-   "source": "nca",
-   "name": "Valley's Bakery House of Bread",
-   "address": "3205 Canton Rd, #133 Marietta, GA 30066",
-   "website": "https://nationalceliac.org/directory/listing/valleys-house-of-bread",
-   "lat": 34.029984,
-   "lng": -84.531045,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3737",
-   "source": "nca",
-   "name": "Hotel Monroe",
-   "address": "120 Walnut Street Monroe, LA 71201",
-   "website": "https://nationalceliac.org/directory/listing/hotel-monroe",
-   "lat": 32.502339,
-   "lng": -92.120681,
-   "types": [
-    "Hotel"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3728",
-   "source": "nca",
-   "name": "Let's Go Coffee Company",
-   "address": "358 Main Street Emmaus, PA",
-   "website": "https://nationalceliac.org/directory/listing/lets-go-coffee-company-1",
-   "lat": 40.534613,
-   "lng": -75.493824,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3727",
-   "source": "nca",
-   "name": "Anytime Arepa Zocalo Food Park",
-   "address": "636 S. 6th Street at Zocalo Food Park 53204",
-   "website": "https://nationalceliac.org/directory/listing/anytime-arepa-zocalo-food-park",
-   "lat": 43.024399,
-   "lng": -87.920576,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3726",
-   "source": "nca",
-   "name": "Anytime Arepa 3rd Street Market Hall",
-   "address": "275 W Wisconsin Avenue, Milwaukee, WI 53203",
-   "website": "https://nationalceliac.org/directory/listing/anytime-arepa-3rd-street-market-hall",
-   "lat": 43.038101,
-   "lng": -87.916926,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3725",
-   "source": "nca",
-   "name": "Mr. Papas2Go",
-   "address": "St. Charles, MO, United States, Missouri",
-   "website": "https://nationalceliac.org/directory/listing/mr-papas2go",
-   "lat": 38.795373,
-   "lng": -90.597961,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3683",
-   "source": "nca",
-   "name": "Starburst Parlor Keto Bakery",
-   "address": "2202 W Charleston Blvd, Las Vegas, NV 89102",
-   "website": "https://nationalceliac.org/directory/listing/starburst-parlor-keto-bakery",
-   "lat": 36.15958,
-   "lng": -115.17459,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3681",
-   "source": "nca",
-   "name": "Lonesome Dove Lodge Bar & Grill",
-   "address": "510 W Huron Rd, Au Gres, Michigan, 48703",
-   "website": "https://nationalceliac.org/directory/listing/lonesome-dove-lodge-bar-grill",
-   "lat": 44.048962,
-   "lng": -83.707144,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3658",
-   "source": "nca",
-   "name": "Something Sweet Without Wheat",
-   "address": "19 Sixth Road Woburn MA 01801",
-   "website": "https://nationalceliac.org/directory/listing/something-sweet-without-wheat-4",
-   "lat": 42.511645,
-   "lng": -71.149531,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3652",
-   "source": "nca",
-   "name": "Grain Artisan Bakery + Craft Coffee",
-   "address": "717 1st St, Snohomish, WA, USA",
-   "website": "https://nationalceliac.org/directory/listing/grain-artisan-bakery-craft-coffee",
-   "lat": 47.910786,
-   "lng": -122.092515,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3639",
-   "source": "nca",
-   "name": "Sweet Impastries",
-   "address": "1551 East Elliot Road, 102 Gilbert, Arizona 85234",
-   "website": "https://nationalceliac.org/directory/listing/sweet-impastries",
-   "lat": 33.349833,
-   "lng": -111.759444,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3548",
-   "source": "nca",
-   "name": "Honey Haven Baking Co",
-   "address": "603 N 3rd St. Marquette, Michigan 49855",
-   "website": "https://nationalceliac.org/directory/listing/honey-haven-baking-co",
-   "lat": 46.548341,
-   "lng": -87.397475,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3519",
-   "source": "nca",
-   "name": "Brightside Cafe",
-   "address": "101 W Kirkwood Ave, Bloomington, IN 47404",
-   "website": "https://nationalceliac.org/directory/listing/brightside-cafe",
-   "lat": 39.166457,
-   "lng": -86.536729,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3516",
-   "source": "nca",
-   "name": "Petok Culinary Experiences",
-   "address": "Petoskey Michigan 49770",
-   "website": "https://nationalceliac.org/directory/listing/petok-culinary-experiences",
-   "lat": 45.364915,
-   "lng": -85.095606,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3515",
-   "source": "nca",
-   "name": "FORK Included FORK!N Mill City",
-   "address": "108 Merrimack St. , Lowell, MA",
-   "website": "https://nationalceliac.org/directory/listing/fork-included",
-   "lat": 42.645544,
-   "lng": -71.312048,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3508",
-   "source": "nca",
-   "name": "Almotti",
-   "address": "14395 SW 139th Ct, Suite 102 Miami, FL 33186",
-   "website": "https://nationalceliac.org/directory/listing/almotti",
-   "lat": 25.633757,
-   "lng": -80.422231,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3505",
-   "source": "nca",
-   "name": "P.S. I Love You",
-   "address": "Brookline, MA",
-   "website": "https://nationalceliac.org/directory/listing/p-s-i-love-you",
-   "lat": 42.323197,
-   "lng": -71.183546,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3503",
-   "source": "nca",
-   "name": "World of Chantilly",
-   "address": "4302 Farragut Road. Brooklyn, NY 11203",
-   "website": "https://nationalceliac.org/directory/listing/world-of-chantilly",
-   "lat": 40.636683,
-   "lng": -73.937914,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3452",
-   "source": "nca",
-   "name": "Sweets & Co",
-   "address": "294 Main Street Saco, ME 04072",
-   "website": "https://nationalceliac.org/directory/listing/sweets-co",
-   "lat": 43.498867,
-   "lng": -70.447733,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3435",
-   "source": "nca",
-   "name": "Tacowala (A Vegetarian @ Vegan Taqueria)",
-   "address": "133 East Main Street, Somerville, NJ, USA",
-   "website": "https://nationalceliac.org/directory/listing/tacowala-a-vegetarian-vegan-taqueria-1",
-   "lat": 40.566729,
-   "lng": -74.606903,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3348",
-   "source": "nca",
-   "name": "Erica Joy Bakes",
-   "address": "77 East Main Street Lititz, PA 17543",
-   "website": "https://nationalceliac.org/directory/listing/erica-joy-bakes",
-   "lat": 40.156856,
-   "lng": -76.307095,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3343",
-   "source": "nca",
-   "name": "PowerSoul Cafe Henderson",
-   "address": "1469 E. Lake Mead Parkway, Suite 100, Henderson, Nevada, 89115",
-   "website": "https://nationalceliac.org/directory/listing/powersoul-cafe-henderson",
-   "lat": 36.075578,
-   "lng": -114.954017,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3342",
-   "source": "nca",
-   "name": "PowerSoul Cafe Valley View Blvd",
-   "address": "3501 South Valley View Blvd, Las Vegas, Nevada, 89103",
-   "website": "https://nationalceliac.org/directory/listing/power-soul-cafe-valley-view-blvd",
-   "lat": 36.126178,
-   "lng": -115.193057,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3341",
-   "source": "nca",
-   "name": "PowerSoul Cafe Warm Springs Road",
-   "address": "8180 W Warm Springs Road, Bldg. 5, #100, Las Vegas, Nevada, 89113",
-   "website": "https://nationalceliac.org/directory/listing/powersoul-cafe-warm-springs-road",
-   "lat": 36.055756,
-   "lng": -115.272551,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3326",
-   "source": "nca",
-   "name": "The Cookie Connection",
-   "address": "2803 Brewerton Road, Syracuse, NY 13211",
-   "website": "https://nationalceliac.org/directory/listing/the-cookie-connection",
-   "lat": 43.106035,
-   "lng": -76.150701,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3324",
-   "source": "nca",
-   "name": "City Baking",
-   "address": "10-41 45th Ave, Long Island City, NY 11101",
-   "website": "https://nationalceliac.org/directory/listing/city-baking",
-   "lat": 40.74813,
-   "lng": -73.95312,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3323",
-   "source": "nca",
-   "name": "Nani Sweets Gluten Free Bakery",
-   "address": "Hialeah, FL 33081",
-   "website": "https://nationalceliac.org/directory/listing/nani-sweets-gluten-free-bakery",
-   "lat": 25.866987,
-   "lng": -80.395931,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3322",
-   "source": "nca",
-   "name": "Starseed Bakery",
-   "address": "100 Hibernia Ave, Rockaway, NJ 07866",
-   "website": "https://nationalceliac.org/directory/listing/starseed-bakery-1",
-   "lat": 40.907139,
-   "lng": -74.506931,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3321",
-   "source": "nca",
-   "name": "D's Bakeshop",
-   "address": "Boston, MA",
-   "website": "https://nationalceliac.org/directory/listing/ds-bakeshop",
-   "lat": 42.314232,
-   "lng": -71.135433,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3320",
-   "source": "nca",
-   "name": "Specially Made Cakes",
-   "address": "271 Chesley Hill Rd Rochester, NH 03839",
-   "website": "https://nationalceliac.org/directory/listing/specially-made-cakes",
-   "lat": 43.278678,
-   "lng": -70.984876,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3319",
-   "source": "nca",
-   "name": "Vital Root",
-   "address": "3915 Tennyson St, Denver, CO 80212, United States",
-   "website": "https://nationalceliac.org/directory/listing/vital-root",
-   "lat": 39.771411,
-   "lng": -105.044303,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3317",
-   "source": "nca",
-   "name": "Gluten-Free from The Dipped / The Dipped Donut",
-   "address": "256 S. Sandusky St. Delaware, OH 43015",
-   "website": "https://nationalceliac.org/directory/listing/gluten-free-from-the-dipped",
-   "lat": 40.29076,
-   "lng": -83.071687,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3182",
-   "source": "nca",
-   "name": "Gluten-Free Goose",
-   "address": "6601 Sugar Valley Drive #115 Nashville, TN 37211",
-   "website": "https://nationalceliac.org/directory/listing/gluten-free-goose",
-   "lat": 36.01586,
-   "lng": -86.706976,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3015",
-   "source": "nca",
-   "name": "Argentis Gluten-Free Bakery",
-   "address": "42 Milton Ave, Ste. B Alpharetta, GA 30009",
-   "website": "https://nationalceliac.org/directory/listing/argentis-gluten-free-bakery",
-   "lat": 34.075438,
-   "lng": -84.297993,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:3003",
-   "source": "nca",
-   "name": "Leven Baking Company",
-   "address": "Houston, TX",
-   "website": "https://nationalceliac.org/directory/listing/leven-baking-company",
-   "lat": 42.404652,
-   "lng": -71.066339,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:2618",
-   "source": "nca",
-   "name": "Gluten Free Bakery Girl",
-   "address": "116 N Talbot St, Saint Michaels, MD, USA",
-   "website": "https://nationalceliac.org/directory/listing/gluten-free-bakery-girl",
-   "lat": 38.787297,
-   "lng": -76.224953,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "nca:2069",
-   "source": "nca",
-   "name": "New Cascadia Traditional",
-   "address": "1700 Southeast 6th Avenue, Portland, OR, United States",
-   "website": "https://nationalceliac.org/directory/listing/new-cascadia-traditional",
-   "lat": 45.510658,
-   "lng": -122.659514,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "quebec:4dc4cb7b9687",
-   "source": "quebec",
-   "name": "Cantine Panella sans gluten",
-   "address": "515 rue St-Zotique Est, Montréal",
-   "website": "https://www.panella.ca/",
-   "lat": 45.536639,
-   "lng": -73.607698,
-   "types": [
-    "Bakery",
-    "Restaurant"
-   ],
-   "accredited": true,
-   "phone": "514-236-8658"
-  },
-  {
-   "id": "quebec:986169a6d1a6",
-   "source": "quebec",
-   "name": "Mako Foods",
-   "address": "4200 chemin de la Savane, Saint-Hubert",
-   "website": "http://www.makofoods.ca",
-   "lat": 45.512388,
-   "lng": -73.432626,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true,
-   "phone": "514-400-3699"
-  },
-  {
-   "id": "quebec:1acd4c9a9717",
-   "source": "quebec",
-   "name": "Parc Sans Gluten",
-   "address": "4050 Av. du Parc-La Fontaine, Montréal",
-   "website": "https://parcsansgluten.com/",
-   "lat": 45.524407,
-   "lng": -73.572697,
-   "types": [],
-   "accredited": true,
-   "phone": "438-476-0648"
-  },
-  {
-   "id": "russia:5c5788ef02e9",
-   "source": "russia",
-   "name": "NOSUGAR Bakery",
-   "address": "Грузинский вал, 11с4, Москва",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 55.774346,
-   "lng": 37.578898,
-   "types": [
-    "Bakery",
-    "Cafe"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "russia:f7e713f675ae",
-   "source": "russia",
-   "name": "NoSugar Bistro",
-   "address": "Большой Кисловский переулок, 6, Москва",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 55.754539,
-   "lng": 37.606651,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "russia:af5b5c00eb8c",
-   "source": "russia",
-   "name": "Кондитерский цех кафе \"Культурный код\"",
-   "address": "ул.Чаянова, 12, Москва",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 55.775885,
-   "lng": 37.595996,
-   "types": [
-    "Bakery",
-    "Cafe"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "russia:baeae57f2c7f",
-   "source": "russia",
-   "name": "Изумрудный город",
-   "address": "ул. Лысогорская, д.89 к.3, Нижний Новгород",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 56.299126,
-   "lng": 44.084818,
-   "types": [
-    "Bakery",
-    "Cafe"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "russia:09c1ff50f05b",
-   "source": "russia",
-   "name": "Ферма Бенуа",
-   "address": "Тихорецкий, д. 17, Санкт-Петербург",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 60.01935,
-   "lng": 30.370403,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "russia:6ea8a91adf1e",
-   "source": "russia",
-   "name": "NO Regrets Gluten-Free",
-   "address": "Большая Зеленина, 34, Санкт-Петербург",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 59.964836,
-   "lng": 30.284066,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true
-  },
-  {
-   "id": "russia:61ddc7f61c9e",
-   "source": "russia",
-   "name": "ФРИТЕРИЯ Картофель & батат",
-   "address": "ул. Решетникова, 12, «Московский рынок», Санкт-Петербург",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 59.879196,
-   "lng": 30.323854,
-   "types": [],
-   "accredited": true
-  },
-  {
-   "id": "russia:9dc548238a54",
-   "source": "russia",
-   "name": "РисЛен",
-   "address": "ул. Тухачевского, д. 16 Б, Городской рынок, место 36, Ставрополь",
-   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
-   "lat": 45.01296,
-   "lng": 41.915524,
-   "types": [
-    "Bakery",
-    "Cafe"
-   ],
-   "accredited": true
-  },
-  {
    "id": "acsg:asador-chelin",
    "source": "acsg",
    "name": "Asador Chelín",
@@ -23191,1158 +22537,658 @@
    "phone": "+34640965996"
   },
   {
-   "id": "nca:3938",
+   "id": "nca:3897",
    "source": "nca",
-   "name": "Dough Goat Bakery",
-   "address": "7 Ermer Rd, Salem, NH 03079",
-   "website": "https://nationalceliac.org/directory/listing/dough-goat-bakery",
-   "lat": 42.844757,
-   "lng": -71.222849,
+   "name": "Holistic Homestead Homestead Kitchen",
+   "address": "2396 250th Avenue Brook Park, MN 55007",
+   "website": "https://nationalceliac.org/directory/listing/holistic-homestead-homestead-kitchen",
+   "lat": 45.948677,
+   "lng": -93.229276,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3935",
+   "id": "nca:3887",
    "source": "nca",
-   "name": "All Day Cravings by Owasso Sweets",
-   "address": "11595 E 116th St N, Collinsville, OK 74021",
-   "website": "https://nationalceliac.org/directory/listing/all-day-cravings-by-owasso-sweets",
-   "lat": 36.32236,
-   "lng": -95.84752,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3930",
-   "source": "nca",
-   "name": "The Rabbit Hole",
-   "address": "3472 Mission Street, San Francisco, CA, USA",
-   "website": "https://nationalceliac.org/directory/listing/the-rabbit-hole",
-   "lat": 37.741215,
-   "lng": -122.423023,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3929",
-   "source": "nca",
-   "name": "Glucias",
-   "address": "91 Mineola Blvd, Mineola, NY 11501",
-   "website": "https://nationalceliac.org/directory/listing/glucias",
-   "lat": 40.741248,
-   "lng": -73.643097,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3928",
-   "source": "nca",
-   "name": "Bibibop Eddy Street Commons South Bend",
-   "address": "1234 N. Eddy Street, Suite 109, South Bend, IN 46617",
-   "website": "https://nationalceliac.org/directory/listing/bibibop-eddy-street-commons-south-bend",
-   "lat": 41.69211,
-   "lng": -86.237819,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3927",
-   "source": "nca",
-   "name": "Impact Williamsburg",
-   "address": "524 Driggs Ave. Brooklyn, New York, NY 11211",
-   "website": "https://nationalceliac.org/directory/listing/impact-williamsburg",
-   "lat": 40.717807,
-   "lng": -73.958593,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3926",
-   "source": "nca",
-   "name": "Impact Nomad",
-   "address": "1123 Broadway New York, NY 10010",
-   "website": "https://nationalceliac.org/directory/listing/impact-nomad",
-   "lat": 40.743399,
-   "lng": -73.992022,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3922",
-   "source": "nca",
-   "name": "Amaranth Gluten Free Bakery",
-   "address": "614 4th St, Lancaster, PA 17603",
-   "website": "https://nationalceliac.org/directory/listing/amaranth-gluten-free-bakery",
-   "lat": 40.032851,
-   "lng": -76.321962,
+   "name": "Confection Connection",
+   "address": "28 Lake St Owego, New York 13827-1692",
+   "website": "https://nationalceliac.org/directory/listing/confection-connection",
+   "lat": 42.103356,
+   "lng": -76.263675,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3919",
+   "id": "nca:3820",
    "source": "nca",
-   "name": "Joyfulls Bakery",
-   "address": "101 D South Owa Boulevard, Foley, AL, USA",
-   "website": "https://nationalceliac.org/directory/listing/joyfulls-bakery",
-   "lat": 30.374899,
-   "lng": -87.658653,
+   "name": "Valley's Bakery House of Bread",
+   "address": "3205 Canton Rd, #133 Marietta, GA 30066",
+   "website": "https://nationalceliac.org/directory/listing/valleys-house-of-bread",
+   "lat": 34.029984,
+   "lng": -84.531045,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3918",
+   "id": "nca:3737",
    "source": "nca",
-   "name": "Kindler's",
-   "address": "14816 E Sprague Ave, Spokane Valley, WA 99216",
-   "website": "https://nationalceliac.org/directory/listing/kindlers",
-   "lat": 47.656756,
-   "lng": -117.207735,
+   "name": "Hotel Monroe",
+   "address": "120 Walnut Street Monroe, LA 71201",
+   "website": "https://nationalceliac.org/directory/listing/hotel-monroe",
+   "lat": 32.502339,
+   "lng": -92.120681,
    "types": [
-    "Restaurant"
+    "Hotel"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3905",
+   "id": "nca:3728",
    "source": "nca",
-   "name": "Gluten Free By The Sea",
-   "address": "311 Judges Road 2A, Wilmington, NC, USA",
-   "website": "https://nationalceliac.org/directory/listing/gluten-free-by-the-sea",
-   "lat": 34.254292,
-   "lng": -77.856381,
+   "name": "Let's Go Coffee Company",
+   "address": "358 Main Street Emmaus, PA",
+   "website": "https://nationalceliac.org/directory/listing/lets-go-coffee-company-1",
+   "lat": 40.534613,
+   "lng": -75.493824,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3901",
+   "id": "nca:3727",
    "source": "nca",
-   "name": "Gluten OFF Bakery",
-   "address": "9729 Fair Oaks Blvd Ste A Fair Oaks, California 95628-7086",
-   "website": "https://nationalceliac.org/directory/listing/gluten-off-bakery",
-   "lat": 38.639579,
-   "lng": -121.279124,
+   "name": "Anytime Arepa Zocalo Food Park",
+   "address": "636 S. 6th Street at Zocalo Food Park 53204",
+   "website": "https://nationalceliac.org/directory/listing/anytime-arepa-zocalo-food-park",
+   "lat": 43.024399,
+   "lng": -87.920576,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3726",
+   "source": "nca",
+   "name": "Anytime Arepa 3rd Street Market Hall",
+   "address": "275 W Wisconsin Avenue, Milwaukee, WI 53203",
+   "website": "https://nationalceliac.org/directory/listing/anytime-arepa-3rd-street-market-hall",
+   "lat": 43.038101,
+   "lng": -87.916926,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3725",
+   "source": "nca",
+   "name": "Mr. Papas2Go",
+   "address": "St. Charles, MO, United States, Missouri",
+   "website": "https://nationalceliac.org/directory/listing/mr-papas2go",
+   "lat": 38.795373,
+   "lng": -90.597961,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3683",
+   "source": "nca",
+   "name": "Starburst Parlor Keto Bakery",
+   "address": "2202 W Charleston Blvd, Las Vegas, NV 89102",
+   "website": "https://nationalceliac.org/directory/listing/starburst-parlor-keto-bakery",
+   "lat": 36.15958,
+   "lng": -115.17459,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3900",
+   "id": "nca:3681",
    "source": "nca",
-   "name": "Wauwatiki",
-   "address": "6502 W North Ave Wauwatosa, WI 53213",
-   "website": "https://nationalceliac.org/directory/listing/wauwatiki",
-   "lat": 43.060987,
-   "lng": -87.996393,
+   "name": "Lonesome Dove Lodge Bar & Grill",
+   "address": "510 W Huron Rd, Au Gres, Michigan, 48703",
+   "website": "https://nationalceliac.org/directory/listing/lonesome-dove-lodge-bar-grill",
+   "lat": 44.048962,
+   "lng": -83.707144,
    "types": [
     "Restaurant"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3899",
+   "id": "nca:3658",
    "source": "nca",
-   "name": "Posana Biltmore Park",
-   "address": "264 Thetford St, Asheville, NC 28803",
-   "website": "https://nationalceliac.org/directory/listing/posana-biltmore-park",
-   "lat": 35.484403,
-   "lng": -82.560198,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3888",
-   "source": "nca",
-   "name": "Kalamazoo Cookie Company",
-   "address": "4023 Douglas Ave, Kalamazoo, MI 49004",
-   "website": "https://nationalceliac.org/directory/listing/kalamazoo-cookie-company",
-   "lat": 42.330732,
-   "lng": -85.602035,
+   "name": "Something Sweet Without Wheat",
+   "address": "19 Sixth Road Woburn MA 01801",
+   "website": "https://nationalceliac.org/directory/listing/something-sweet-without-wheat-4",
+   "lat": 42.511645,
+   "lng": -71.149531,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3886",
+   "id": "nca:3652",
    "source": "nca",
-   "name": "Little Sister",
-   "address": "2 Doyle Cove Rd, Rockport, MA 01966",
-   "website": "https://nationalceliac.org/directory/listing/little-sister",
-   "lat": 42.660106,
-   "lng": -70.618046,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3881",
-   "source": "nca",
-   "name": "Sunshine Bistro",
-   "address": "512 East Best Avenue, Coeur d'Alene, ID, USA",
-   "website": "https://nationalceliac.org/directory/listing/sunshine-bistro",
-   "lat": 47.700277,
-   "lng": -116.779233,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3880",
-   "source": "nca",
-   "name": "JP's Pastry Greenville",
-   "address": "215 E. Arlington Blvd., Suite A Greenville, North Carolina 27858",
-   "website": "https://nationalceliac.org/directory/listing/jps-pastry-greenville",
-   "lat": 35.588516,
-   "lng": -77.376256,
+   "name": "Grain Artisan Bakery + Craft Coffee",
+   "address": "717 1st St, Snohomish, WA, USA",
+   "website": "https://nationalceliac.org/directory/listing/grain-artisan-bakery-craft-coffee",
+   "lat": 47.910786,
+   "lng": -122.092515,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3879",
+   "id": "nca:3639",
    "source": "nca",
-   "name": "JP's Pastry Raleigh",
-   "address": "2310 Bale St Ste 104 Raleigh, North Carolina 27608-1795",
-   "website": "https://nationalceliac.org/directory/listing/jps-pastry-raleigh",
-   "lat": 35.812202,
-   "lng": -78.629456,
+   "name": "Sweet Impastries",
+   "address": "1551 East Elliot Road, 102 Gilbert, Arizona 85234",
+   "website": "https://nationalceliac.org/directory/listing/sweet-impastries",
+   "lat": 33.349833,
+   "lng": -111.759444,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3878",
+   "id": "nca:3548",
    "source": "nca",
-   "name": "JP's Pastry Durham",
-   "address": "7072 NC Highway 751 Ste 108 Durham, North Carolina 27707-5736",
-   "website": "https://nationalceliac.org/directory/listing/jps-pastry-durham",
-   "lat": 35.91718,
-   "lng": -78.965293,
+   "name": "Honey Haven Baking Co",
+   "address": "603 N 3rd St. Marquette, Michigan 49855",
+   "website": "https://nationalceliac.org/directory/listing/honey-haven-baking-co",
+   "lat": 46.548341,
+   "lng": -87.397475,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3877",
+   "id": "nca:3519",
    "source": "nca",
-   "name": "JP's Pastry Benson",
-   "address": "111 S Railroad St Benson, North Carolina 27504",
-   "website": "https://nationalceliac.org/directory/listing/jps-pastry-benson",
-   "lat": 35.380718,
-   "lng": -78.55032,
+   "name": "Brightside Cafe",
+   "address": "101 W Kirkwood Ave, Bloomington, IN 47404",
+   "website": "https://nationalceliac.org/directory/listing/brightside-cafe",
+   "lat": 39.166457,
+   "lng": -86.536729,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3516",
+   "source": "nca",
+   "name": "Petok Culinary Experiences",
+   "address": "Petoskey Michigan 49770",
+   "website": "https://nationalceliac.org/directory/listing/petok-culinary-experiences",
+   "lat": 45.364915,
+   "lng": -85.095606,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3515",
+   "source": "nca",
+   "name": "FORK Included FORK!N Mill City",
+   "address": "108 Merrimack St. , Lowell, MA",
+   "website": "https://nationalceliac.org/directory/listing/fork-included",
+   "lat": 42.645544,
+   "lng": -71.312048,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3508",
+   "source": "nca",
+   "name": "Almotti",
+   "address": "14395 SW 139th Ct, Suite 102 Miami, FL 33186",
+   "website": "https://nationalceliac.org/directory/listing/almotti",
+   "lat": 25.633757,
+   "lng": -80.422231,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3869",
+   "id": "nca:3505",
    "source": "nca",
-   "name": "Bonne the Baker",
-   "address": "2 Cellu Dr Unit 107, Nashua, NH, United States, 03063",
-   "website": "https://nationalceliac.org/directory/listing/bonne-the-baker",
-   "lat": 42.797725,
-   "lng": -71.533772,
+   "name": "P.S. I Love You",
+   "address": "Brookline, MA",
+   "website": "https://nationalceliac.org/directory/listing/p-s-i-love-you",
+   "lat": 42.323197,
+   "lng": -71.183546,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3868",
+   "id": "nca:3503",
    "source": "nca",
-   "name": "Smash Meals",
-   "address": "1917 Meadowview Pkwy, Suite 100, Kingsport, TN 37660",
-   "website": "https://nationalceliac.org/directory/listing/smash-meals",
-   "lat": 36.504981,
-   "lng": -82.56913,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3867",
-   "source": "nca",
-   "name": "Ruby Baking Co",
-   "address": "811 E. Yellowjacket Ln. Rockwall, Tx. 75087",
-   "website": "https://nationalceliac.org/directory/listing/ruby-baking-co",
-   "lat": 32.913012,
-   "lng": -96.453818,
+   "name": "World of Chantilly",
+   "address": "4302 Farragut Road. Brooklyn, NY 11203",
+   "website": "https://nationalceliac.org/directory/listing/world-of-chantilly",
+   "lat": 40.636683,
+   "lng": -73.937914,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3866",
+   "id": "nca:3452",
    "source": "nca",
-   "name": "The Well W Monroe St",
-   "address": "409 W Monroe St Austin, TX 78704",
-   "website": "https://nationalceliac.org/directory/listing/the-well-w-monroe-st",
-   "lat": 30.248726,
-   "lng": -97.756935,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3865",
-   "source": "nca",
-   "name": "The Well Brazos St",
-   "address": "501 Brazos St Austin, TX 78701",
-   "website": "https://nationalceliac.org/directory/listing/the-well-brazos-st",
-   "lat": 30.266923,
-   "lng": -97.744176,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3864",
-   "source": "nca",
-   "name": "The Well Bee Caves Road",
-   "address": "6317 Bee Caves Road, Suite 200 Austin, TX 78746",
-   "website": "https://nationalceliac.org/directory/listing/the-well-bee-caves-road",
-   "lat": 30.296129,
-   "lng": -97.835461,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3863",
-   "source": "nca",
-   "name": "The Well West 2nd St",
-   "address": "440 W 2nd Street Austin, TX 78701",
-   "website": "https://nationalceliac.org/directory/listing/the-well-west-2nd-st",
-   "lat": 30.265604,
-   "lng": -97.750882,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3857",
-   "source": "nca",
-   "name": "Chicked Out Nuggz",
-   "address": "997 Sandy Lane Warwick RI 02889",
-   "website": "https://nationalceliac.org/directory/listing/chicked-out-nuggz",
-   "lat": 41.706699,
-   "lng": -71.418847,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3856",
-   "source": "nca",
-   "name": "Disco Chicken & Donuts",
-   "address": "2201 Kerns Rising Way #120 Located inside Kearns Food Hall Knoxville, TN 37920",
-   "website": "https://nationalceliac.org/directory/listing/disco-chicken-donuts",
-   "lat": 35.953422,
-   "lng": -83.917269,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3819",
-   "source": "nca",
-   "name": "Tru Pizza Wyandotte",
-   "address": "3144 Biddle Avenue, Wyandotte, MI 48192",
-   "website": "https://nationalceliac.org/directory/listing/tru-pizza-wyandotte",
-   "lat": 42.201582,
-   "lng": -83.152968,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3818",
-   "source": "nca",
-   "name": "Tru Pizza Plymouth",
-   "address": "41116 Five Mile Rd Plymouth, MI 48170",
-   "website": "https://nationalceliac.org/directory/listing/tru-pizza-plymouth",
-   "lat": 42.395901,
-   "lng": -83.452909,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3817",
-   "source": "nca",
-   "name": "The Guardian Bake Shop",
-   "address": "2095 East 17th Street Idaho Falls, ID 83404",
-   "website": "https://nationalceliac.org/directory/listing/the-guardian-bake-shop",
-   "lat": 43.483027,
-   "lng": -111.994053,
+   "name": "Sweets & Co",
+   "address": "294 Main Street Saco, ME 04072",
+   "website": "https://nationalceliac.org/directory/listing/sweets-co",
+   "lat": 43.498867,
+   "lng": -70.447733,
    "types": [
     "Bakery"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3816",
+   "id": "nca:3435",
    "source": "nca",
-   "name": "Teocalli Cocina LoHi",
-   "address": "1575 Boulder St Denver, CO 80211",
-   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-lohi",
-   "lat": 39.759241,
-   "lng": -105.013503,
+   "name": "Tacowala (A Vegetarian @ Vegan Taqueria)",
+   "address": "133 East Main Street, Somerville, NJ, USA",
+   "website": "https://nationalceliac.org/directory/listing/tacowala-a-vegetarian-vegan-taqueria-1",
+   "lat": 40.566729,
+   "lng": -74.606903,
    "types": [
     "Restaurant"
    ],
-   "accredited": false,
-   "level": "community"
+   "accredited": true
   },
   {
-   "id": "nca:3815",
+   "id": "nca:3348",
    "source": "nca",
-   "name": "Teocalli Cocina Longmont",
-   "address": "460 Main St Longmont, CO 80501",
-   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-longmont",
-   "lat": 40.166913,
-   "lng": -105.104763,
+   "name": "Erica Joy Bakes",
+   "address": "77 East Main Street Lititz, PA 17543",
+   "website": "https://nationalceliac.org/directory/listing/erica-joy-bakes",
+   "lat": 40.156856,
+   "lng": -76.307095,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3343",
+   "source": "nca",
+   "name": "PowerSoul Cafe Henderson",
+   "address": "1469 E. Lake Mead Parkway, Suite 100, Henderson, Nevada, 89115",
+   "website": "https://nationalceliac.org/directory/listing/powersoul-cafe-henderson",
+   "lat": 36.075578,
+   "lng": -114.954017,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3342",
+   "source": "nca",
+   "name": "PowerSoul Cafe Valley View Blvd",
+   "address": "3501 South Valley View Blvd, Las Vegas, Nevada, 89103",
+   "website": "https://nationalceliac.org/directory/listing/power-soul-cafe-valley-view-blvd",
+   "lat": 36.126178,
+   "lng": -115.193057,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3341",
+   "source": "nca",
+   "name": "PowerSoul Cafe Warm Springs Road",
+   "address": "8180 W Warm Springs Road, Bldg. 5, #100, Las Vegas, Nevada, 89113",
+   "website": "https://nationalceliac.org/directory/listing/powersoul-cafe-warm-springs-road",
+   "lat": 36.055756,
+   "lng": -115.272551,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3326",
+   "source": "nca",
+   "name": "The Cookie Connection",
+   "address": "2803 Brewerton Road, Syracuse, NY 13211",
+   "website": "https://nationalceliac.org/directory/listing/the-cookie-connection",
+   "lat": 43.106035,
+   "lng": -76.150701,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3324",
+   "source": "nca",
+   "name": "City Baking",
+   "address": "10-41 45th Ave, Long Island City, NY 11101",
+   "website": "https://nationalceliac.org/directory/listing/city-baking",
+   "lat": 40.74813,
+   "lng": -73.95312,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3323",
+   "source": "nca",
+   "name": "Nani Sweets Gluten Free Bakery",
+   "address": "Hialeah, FL 33081",
+   "website": "https://nationalceliac.org/directory/listing/nani-sweets-gluten-free-bakery",
+   "lat": 25.866987,
+   "lng": -80.395931,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3322",
+   "source": "nca",
+   "name": "Starseed Bakery",
+   "address": "100 Hibernia Ave, Rockaway, NJ 07866",
+   "website": "https://nationalceliac.org/directory/listing/starseed-bakery-1",
+   "lat": 40.907139,
+   "lng": -74.506931,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3321",
+   "source": "nca",
+   "name": "D's Bakeshop",
+   "address": "Boston, MA",
+   "website": "https://nationalceliac.org/directory/listing/ds-bakeshop",
+   "lat": 42.314232,
+   "lng": -71.135433,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3320",
+   "source": "nca",
+   "name": "Specially Made Cakes",
+   "address": "271 Chesley Hill Rd Rochester, NH 03839",
+   "website": "https://nationalceliac.org/directory/listing/specially-made-cakes",
+   "lat": 43.278678,
+   "lng": -70.984876,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3319",
+   "source": "nca",
+   "name": "Vital Root",
+   "address": "3915 Tennyson St, Denver, CO 80212, United States",
+   "website": "https://nationalceliac.org/directory/listing/vital-root",
+   "lat": 39.771411,
+   "lng": -105.044303,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3317",
+   "source": "nca",
+   "name": "Gluten-Free from The Dipped / The Dipped Donut",
+   "address": "256 S. Sandusky St. Delaware, OH 43015",
+   "website": "https://nationalceliac.org/directory/listing/gluten-free-from-the-dipped",
+   "lat": 40.29076,
+   "lng": -83.071687,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3182",
+   "source": "nca",
+   "name": "Gluten-Free Goose",
+   "address": "6601 Sugar Valley Drive #115 Nashville, TN 37211",
+   "website": "https://nationalceliac.org/directory/listing/gluten-free-goose",
+   "lat": 36.01586,
+   "lng": -86.706976,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3015",
+   "source": "nca",
+   "name": "Argentis Gluten-Free Bakery",
+   "address": "42 Milton Ave, Ste. B Alpharetta, GA 30009",
+   "website": "https://nationalceliac.org/directory/listing/argentis-gluten-free-bakery",
+   "lat": 34.075438,
+   "lng": -84.297993,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:3003",
+   "source": "nca",
+   "name": "Leven Baking Company",
+   "address": "Houston, TX",
+   "website": "https://nationalceliac.org/directory/listing/leven-baking-company",
+   "lat": 42.404652,
+   "lng": -71.066339,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:2618",
+   "source": "nca",
+   "name": "Gluten Free Bakery Girl",
+   "address": "116 N Talbot St, Saint Michaels, MD, USA",
+   "website": "https://nationalceliac.org/directory/listing/gluten-free-bakery-girl",
+   "lat": 38.787297,
+   "lng": -76.224953,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "nca:2069",
+   "source": "nca",
+   "name": "New Cascadia Traditional",
+   "address": "1700 Southeast 6th Avenue, Portland, OR, United States",
+   "website": "https://nationalceliac.org/directory/listing/new-cascadia-traditional",
+   "lat": 45.510658,
+   "lng": -122.659514,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "quebec:4dc4cb7b9687",
+   "source": "quebec",
+   "name": "Cantine Panella sans gluten",
+   "address": "515 rue St-Zotique Est, Montréal",
+   "website": "https://www.panella.ca/",
+   "lat": 45.536639,
+   "lng": -73.607698,
+   "types": [
+    "Bakery",
+    "Restaurant"
+   ],
+   "accredited": true,
+   "phone": "514-236-8658"
+  },
+  {
+   "id": "quebec:986169a6d1a6",
+   "source": "quebec",
+   "name": "Mako Foods",
+   "address": "4200 chemin de la Savane, Saint-Hubert",
+   "website": "http://www.makofoods.ca",
+   "lat": 45.512388,
+   "lng": -73.432626,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true,
+   "phone": "514-400-3699"
+  },
+  {
+   "id": "quebec:1acd4c9a9717",
+   "source": "quebec",
+   "name": "Parc Sans Gluten",
+   "address": "4050 Av. du Parc-La Fontaine, Montréal",
+   "website": "https://parcsansgluten.com/",
+   "lat": 45.524407,
+   "lng": -73.572697,
    "types": [],
-   "accredited": false,
-   "level": "community"
+   "accredited": true,
+   "phone": "438-476-0648"
   },
   {
-   "id": "nca:3814",
-   "source": "nca",
-   "name": "Teocalli Cocina Arvada",
-   "address": "5770 Olde Wadsworth Blvd Arvada, CO 80002-2549",
-   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-arvada",
-   "lat": 39.801729,
-   "lng": -105.083717,
+   "id": "russia:5c5788ef02e9",
+   "source": "russia",
+   "name": "NOSUGAR Bakery",
+   "address": "Грузинский вал, 11с4, Москва",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 55.774346,
+   "lng": 37.578898,
    "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3813",
-   "source": "nca",
-   "name": "Teocalli Cocina Lafayette",
-   "address": "103 N. Public Rd. Unit C. Lafayette, CO 80026",
-   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-lafayette",
-   "lat": 39.998437,
-   "lng": -105.093226,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3811",
-   "source": "nca",
-   "name": "Quiero Arepas Avanti Boulder",
-   "address": "1401 Pearl Street Boulder, CO 80302",
-   "website": "https://nationalceliac.org/directory/listing/quiero-arepas-avanti-boulder",
-   "lat": 40.018694,
-   "lng": -105.279702,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3810",
-   "source": "nca",
-   "name": "Quiero Arepas Avanti Denver",
-   "address": "3200 N Pecos St Denver, CO 80211",
-   "website": "https://nationalceliac.org/directory/listing/quiero-arepas-avanti-denver",
-   "lat": 39.762265,
-   "lng": -105.008705,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3803",
-   "source": "nca",
-   "name": "Quiero Arepas Pearl St Denver",
-   "address": "1859 South Pearl Street, Denver, CO, USA",
-   "website": "https://nationalceliac.org/directory/listing/quiero-arepas",
-   "lat": 39.682908,
-   "lng": -104.983338,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3799",
-   "source": "nca",
-   "name": "Rocky Mountain Tap & Garden",
-   "address": "1071 Courtesy Road Louisville, CO 80027",
-   "website": "https://nationalceliac.org/directory/listing/rocky-mountain-tap-garden",
-   "lat": 39.980488,
-   "lng": -105.131573,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3785",
-   "source": "nca",
-   "name": "A La Mode",
-   "address": "159 Liberty St, Southington, CT 06489",
-   "website": "https://nationalceliac.org/directory/listing/a-la-mode-1",
-   "lat": 41.598761,
-   "lng": -72.883402,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3784",
-   "source": "nca",
-   "name": "Faith Cafe",
-   "address": "106 CT-66 E Columbia, CT 06237",
-   "website": "https://nationalceliac.org/directory/listing/faith-cafe",
-   "lat": 41.717711,
-   "lng": -72.264524,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3783",
-   "source": "nca",
-   "name": "Kitchen by Melissa",
-   "address": "1891 Post Rd, Fairfield, CT 06824",
-   "website": "https://nationalceliac.org/directory/listing/kitchen-by-melissa",
-   "lat": 41.140534,
-   "lng": -73.267473,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3782",
-   "source": "nca",
-   "name": "Teff",
-   "address": "84 West Park Place (Columbus Park) Stamford, Connecticut 06902",
-   "website": "https://nationalceliac.org/directory/listing/teff",
-   "lat": 41.053145,
-   "lng": -73.544387,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3781",
-   "source": "nca",
-   "name": "Catch a Healthy Habit",
-   "address": "39 Unquowa Road, Fairfield, CT, 06824",
-   "website": "https://nationalceliac.org/directory/listing/catch-a-healthy-habit",
-   "lat": 41.141989,
-   "lng": -73.259484,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3780",
-   "source": "nca",
-   "name": "Botanika",
-   "address": "424 Main St, Ridgefield, CT 06877",
-   "website": "https://nationalceliac.org/directory/listing/botanika",
-   "lat": 41.282059,
-   "lng": -73.50072,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3779",
-   "source": "nca",
-   "name": "Rizzo's Pizza Tub",
-   "address": "2411 Whitney Avenue Hamden, Ct 06518",
-   "website": "https://nationalceliac.org/directory/listing/rizzos-pizza-tub",
-   "lat": 41.385169,
-   "lng": -72.903494,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3778",
-   "source": "nca",
-   "name": "Moo Over",
-   "address": "6380 W Jefferson Blvd, Fort Wayne, IN 46804",
-   "website": "https://nationalceliac.org/directory/listing/moo-over",
-   "lat": 41.056292,
-   "lng": -85.228827,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3777",
-   "source": "nca",
-   "name": "Goop Kitchen South Bay @ The Works Food Hall",
-   "address": "710 South Allied Way El Segundo, CA 90245",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-south-bay-the-works-food-hall",
-   "lat": 33.906817,
-   "lng": -118.393126,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3776",
-   "source": "nca",
-   "name": "Goop Kitchen Studio City @ Door Dash Kitchen",
-   "address": "5643 Lankershim Blvd North Hollywood, CA 91601",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-studio-city",
-   "lat": 34.17339,
-   "lng": -118.382661,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3775",
-   "source": "nca",
-   "name": "Goop Kitchen Venice Beach @ Colony Cooks",
-   "address": "401 Lincoln Blvd Venice, CA 90291",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-venice-beach",
-   "lat": 34.000584,
-   "lng": -118.469428,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3774",
-   "source": "nca",
-   "name": "Goop Kitchen Sunnyvale",
-   "address": "1026 W. Evelyn Ave Sunnyvale, CA 94086",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-sunnyvale",
-   "lat": 37.383122,
-   "lng": -122.048671,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3773",
-   "source": "nca",
-   "name": "Goop Kitchen Silver Lake",
-   "address": "1411 Sunset Blvd, Los Angeles, CA 90026",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-silver-lake",
-   "lat": 34.074485,
-   "lng": -118.270183,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3772",
-   "source": "nca",
-   "name": "Goop Kitchen Santa Monica @ Colony Cooks",
-   "address": "11419 Santa Monica Blvd Los Angeles, CA 90025",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-santa-monica",
-   "lat": 34.045833,
-   "lng": -118.454159,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3771",
-   "source": "nca",
-   "name": "Goop Kitchen Robertson @ Beverly Hills Bites",
-   "address": "8600 W Pico Blvd Los Angeles, CA 90035",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-robertson-beverly-hills-bites",
-   "lat": 34.053435,
-   "lng": -118.381286,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3770",
-   "source": "nca",
-   "name": "Goop Kitchen Pasadena",
-   "address": "1060 E Colorado Blvd Pasadena, CA 91106",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-pasadena",
-   "lat": 34.145732,
-   "lng": -118.131098,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3769",
-   "source": "nca",
-   "name": "Goop Kitchen NYC Midtown West",
-   "address": "245 W 46th St. New York, NY 10036",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-nyc-midtown-west",
-   "lat": 40.759758,
-   "lng": -73.989937,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3768",
-   "source": "nca",
-   "name": "Goop Kitchen Larchmont",
-   "address": "615 N Western Ave Los Angeles, CA 90004",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-larchmont",
-   "lat": 34.082255,
-   "lng": -118.311938,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3767",
-   "source": "nca",
-   "name": "Goop Kitchen Costa Mesa",
-   "address": "1750 Newport Blvd Costa Mesa, CA 92627",
-   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-cosa-mesa",
-   "lat": 33.638966,
-   "lng": -117.922927,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "nca:3766",
-   "source": "nca",
-   "name": "Rebel Rise",
-   "address": "11039 Elm St Rockbrook Village, Omaha NE 68144",
-   "website": "https://nationalceliac.org/directory/listing/rebel-rise",
-   "lat": 41.232472,
-   "lng": -96.087665,
-   "types": [
-    "Bakery"
-   ],
-   "accredited": false,
-   "level": "community"
-  },
-  {
-   "id": "joinville:62f12fcf5471",
-   "source": "joinville",
-   "name": "Café Marques",
-   "address": "Rua Marques de Olinda, 1097, Joinville",
-   "website": "https://www.instagram.com/cafe_marques/",
-   "lat": -26.2727827,
-   "lng": -48.8628203,
-   "types": [
+    "Bakery",
     "Cafe"
    ],
-   "accredited": false,
-   "phone": "(47) 3025-5303",
-   "level": "careful"
+   "accredited": true
   },
   {
-   "id": "joinville:4ce702cc5d5f",
-   "source": "joinville",
-   "name": "Cheirinho de Café By Don Edu",
-   "address": "Rua Camboriú, 160, Joinville",
-   "website": "https://acelbrajoinville.com.br/onde-comer-e-comprar/",
-   "lat": -26.3061049,
-   "lng": -48.8625228,
-   "types": [
-    "Cafe"
-   ],
-   "accredited": false,
-   "phone": "(47) 98808-6365",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:acd3b82b3079",
-   "source": "joinville",
-   "name": "Cheiro de Café By Don Edu",
-   "address": "Rua Rolf Colin, 109 – Sala 13, Joinville",
-   "website": "https://www.instagram.com/cheirodecafebydonedu/",
-   "lat": -26.2926763,
-   "lng": -48.8465867,
-   "types": [
-    "Cafe"
-   ],
-   "accredited": false,
-   "phone": "(47) 98808-6365",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:88fdf6cc2420",
-   "source": "joinville",
-   "name": "Delicias da Fê",
-   "address": "Rua João Ravache, 341, Joinville",
-   "website": "https://www.instagram.com/deliciasda.fe/",
-   "lat": -26.2670852,
-   "lng": -48.8536692,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 98433-0024",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:8f76cbf32db9",
-   "source": "joinville",
-   "name": "Di Mangiare",
-   "address": "Rua Joinville, 13490, Joinville",
-   "website": "https://www.instagram.com/dimangiare/",
-   "lat": -26.2120258,
-   "lng": -48.9051729,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99751-5347",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:a889c2537a85",
-   "source": "joinville",
-   "name": "Digno Atelier",
-   "address": "Rua Eugênio Eduardo Welter, 147, Joinville",
-   "website": "https://www.instagram.com/digno.atelier/",
-   "lat": -26.3495482,
-   "lng": -48.8559322,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 98814-8123",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:6d85aa4a06f2",
-   "source": "joinville",
-   "name": "Ecatarina Gluten Free",
-   "address": "Rua Otto Boehm, 856, Joinville",
-   "website": "https://www.instagram.com/e_glutenfree/",
-   "lat": -26.3030849,
-   "lng": -48.8591966,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 3433-8045",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:e8dd58a8152a",
-   "source": "joinville",
-   "name": "Felizze Trattoria e Fornearia",
-   "address": "Rua Visconde de Taunay, 240 – Centro, Joinville",
-   "website": "https://www.instagram.com/felizzejoinville/",
-   "lat": -26.3029775,
-   "lng": -48.8498797,
+   "id": "russia:f7e713f675ae",
+   "source": "russia",
+   "name": "NoSugar Bistro",
+   "address": "Большой Кисловский переулок, 6, Москва",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 55.754539,
+   "lng": 37.606651,
    "types": [
     "Restaurant"
    ],
-   "accredited": false,
-   "phone": "(47) 99104-5379",
-   "level": "careful"
+   "accredited": true
   },
   {
-   "id": "joinville:918f026541e2",
-   "source": "joinville",
-   "name": "Franguini.Com",
-   "address": "Rua Pedro Mariano de Borba, 95, Joinville",
-   "website": "https://www.instagram.com/pizzariafranguini.comsemgluten/",
-   "lat": -26.27007,
-   "lng": -48.8871606,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99222-5363",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:b94acba8b090",
-   "source": "joinville",
-   "name": "Godisco",
-   "address": "Av. Getúlio Vargas, 377, Joinville",
-   "website": "https://www.instagram.com/godisco.joinville/",
-   "lat": -26.3108147,
-   "lng": -48.8453273,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99101-1055",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:7153b831f009",
-   "source": "joinville",
-   "name": "Mundo Fit Confeitaria",
-   "address": "Rua Lages, 766, Joinville",
-   "website": "https://www.instagram.com/mundofit_confeitaria/",
-   "lat": -26.2966046,
-   "lng": -48.8512221,
+   "id": "russia:af5b5c00eb8c",
+   "source": "russia",
+   "name": "Кондитерский цех кафе \"Культурный код\"",
+   "address": "ул.Чаянова, 12, Москва",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 55.775885,
+   "lng": 37.595996,
    "types": [
-    "Bakery"
-   ],
-   "accredited": false,
-   "phone": "(47) 98907-0677",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:bcf59a634ecd",
-   "source": "joinville",
-   "name": "No Espaço Fit",
-   "address": "Rua Otto Pfuetzenreuter, 231 – Sala 04, Joinville",
-   "website": "https://www.instagram.com/noespacofit/",
-   "lat": -26.2715816,
-   "lng": -48.8724075,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99721-2202",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:065cab774798",
-   "source": "joinville",
-   "name": "Vera Produtos Naturais",
-   "address": "R.Dr. Plácido Olimpio de Oliveira, 1272, Joinville",
-   "website": "https://www.instagram.com/vera_produtosnaturais/",
-   "lat": -26.3111731,
-   "lng": -48.8473215,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99737-5871",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:f0f49277f32e",
-   "source": "joinville",
-   "name": "Veritá",
-   "address": "Rua Orestes Guimarães, 480, Joinville",
-   "website": "https://www.instagram.com/veritasaudaveljoinville/",
-   "lat": -26.29333,
-   "lng": -48.845498,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 3027-5351",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:94c38b02c4da",
-   "source": "joinville",
-   "name": "Jack Burguer",
-   "address": "Rua Florianópolis, 2035, Joinville",
-   "website": "https://www.instagram.com/jackburgerglutenfree/",
-   "lat": -26.331367,
-   "lng": -48.824525,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "phone": "(47) 99936-7765",
-   "level": "community"
-  },
-  {
-   "id": "joinville:dd039ebc7f28",
-   "source": "joinville",
-   "name": "Felizze Cozinha Inclusiva",
-   "address": "Rua Arthur Gumz, 693 (Jantar), Jaraguá do Sul",
-   "website": "https://www.instagram.com/felizze.cozinhainclusiva/",
-   "lat": -26.500857,
-   "lng": -49.084258,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 98488-3879",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:415c4d2674a8",
-   "source": "joinville",
-   "name": "Felizze Grill",
-   "address": "Av. Prefeito Waldemar Grubba, 1317, Jaraguá do Sul",
-   "website": "https://www.instagram.com/felizzegrill/",
-   "lat": -26.478351,
-   "lng": -49.068661,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": false,
-   "phone": "(47) 98488-3879",
-   "level": "careful"
-  },
-  {
-   "id": "joinville:f4842568234e",
-   "source": "joinville",
-   "name": "Gaia Café e Empório",
-   "address": "Rua Hermann Weege, 950, Pomerode",
-   "website": "https://www.instagram.com/gaiacafeemporio/",
-   "lat": -26.731153,
-   "lng": -49.171835,
-   "types": [
+    "Bakery",
     "Cafe"
    ],
-   "accredited": false,
-   "phone": "(47) 99232-8723",
-   "level": "careful"
+   "accredited": true
   },
   {
-   "id": "joinville:09c27ca2a6d0",
-   "source": "joinville",
-   "name": "Nou Gluten Centro",
-   "address": "Rua Barão do Rio Branco, 611 – Sala 02, Jaraguá do Sul",
-   "website": "https://www.instagram.com/nouglutencentro/",
-   "lat": -26.491437,
-   "lng": -49.077417,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99181-2030",
-   "level": "careful"
+   "id": "russia:baeae57f2c7f",
+   "source": "russia",
+   "name": "Изумрудный город",
+   "address": "ул. Лысогорская, д.89 к.3, Нижний Новгород",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 56.299126,
+   "lng": 44.084818,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": true
   },
   {
-   "id": "joinville:e25ed7c9568d",
-   "source": "joinville",
-   "name": "Nou Gluten Barra",
-   "address": "Rua Angelo Rubini, 1079, Jaraguá do Sul",
-   "website": "https://www.instagram.com/nouglutenbarra/",
-   "lat": -26.512859,
-   "lng": -49.120159,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99109-5852",
-   "level": "careful"
+   "id": "russia:09c1ff50f05b",
+   "source": "russia",
+   "name": "Ферма Бенуа",
+   "address": "Тихорецкий, д. 17, Санкт-Петербург",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 60.01935,
+   "lng": 30.370403,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
   },
   {
-   "id": "joinville:d10736ca6fbf",
-   "source": "joinville",
-   "name": "Panfit",
-   "address": "Rua José Emmendoerfer, 1837, Jaraguá do Sul",
-   "website": "https://www.instagram.com/panfit7/",
-   "lat": -26.494802,
-   "lng": -49.089003,
-   "types": [],
-   "accredited": false,
-   "phone": "(47) 99703-7045",
-   "level": "careful"
+   "id": "russia:6ea8a91adf1e",
+   "source": "russia",
+   "name": "NO Regrets Gluten-Free",
+   "address": "Большая Зеленина, 34, Санкт-Петербург",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 59.964836,
+   "lng": 30.284066,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true
   },
   {
-   "id": "joinville:b68ec118b87f",
-   "source": "joinville",
-   "name": "Pãonelli",
-   "address": "Rua Ambrósio Pinter, 69, Jaraguá do Sul",
-   "website": "https://www.instagram.com/paonelli/",
-   "lat": -26.491202,
-   "lng": -49.074273,
+   "id": "russia:61ddc7f61c9e",
+   "source": "russia",
+   "name": "ФРИТЕРИЯ Картофель & батат",
+   "address": "ул. Решетникова, 12, «Московский рынок», Санкт-Петербург",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 59.879196,
+   "lng": 30.323854,
    "types": [],
-   "accredited": false,
-   "phone": "(47) 99107-7736",
-   "level": "careful"
+   "accredited": true
+  },
+  {
+   "id": "russia:9dc548238a54",
+   "source": "russia",
+   "name": "РисЛен",
+   "address": "ул. Тухачевского, д. 16 Б, Городской рынок, место 36, Ставрополь",
+   "website": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
+   "lat": 45.01296,
+   "lng": 41.915524,
+   "types": [
+    "Bakery",
+    "Cafe"
+   ],
+   "accredited": true
   },
   {
    "id": "acsg:20a",
@@ -88788,17 +87634,18 @@
    "level": "careful"
   },
   {
-   "id": "acsg:206496f8ad11",
+   "id": "acsg:melia-sol-y-nieve",
    "source": "acsg",
    "name": "Melia Sol y Nieve****",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Sierra Nevada, Plaza de Pradollano, S/N, 18196 Sierra Nevada, 18196 Sierra Nevada, Granada",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/melia-sol-y-nieve/",
    "lat": 37.095075,
    "lng": -3.39982,
    "types": [
     "Hotel"
    ],
    "accredited": false,
+   "phone": "34958480300",
    "level": "careful"
   },
   {
@@ -88817,45 +87664,48 @@
    "level": "careful"
   },
   {
-   "id": "acsg:c65a1a9e8e19",
+   "id": "acsg:melia-villaitana",
    "source": "acsg",
    "name": "Meliá Villaitana****",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Av. Alcalde Eduardo Zaplana, s/n, 03502 Benidorm, Alicante",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/melia-villaitana/",
    "lat": 38.558339,
    "lng": -0.148498,
    "types": [
     "Hotel"
    ],
    "accredited": false,
+   "phone": "34966815000",
    "level": "careful"
   },
   {
-   "id": "acsg:ba7a0801f76a",
+   "id": "acsg:mena",
    "source": "acsg",
    "name": "Mena",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Carretera de las Rotas, km 5, 03700 Denia, Alicante",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/mena/",
    "lat": 38.824748,
    "lng": 0.156871,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "+34965780943",
    "level": "careful"
   },
   {
-   "id": "acsg:48f2c2880940",
+   "id": "acsg:menlo-park-hotel",
    "source": "acsg",
    "name": "Menlo Park Hotel****",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "92 Headford Rd, H91 HW1C Galway, Galway",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/menlo-park-hotel/",
    "lat": 53.288221,
    "lng": -9.046796,
    "types": [
     "Hotel"
    ],
    "accredited": false,
+   "phone": "35391761122",
    "level": "careful"
   },
   {
@@ -88874,115 +87724,123 @@
    "level": "careful"
   },
   {
-   "id": "acsg:5c402d35c96d",
+   "id": "acsg:meraki",
    "source": "acsg",
    "name": "Meraki",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Plaza del Paraguas, 33003 Oviedo, Asturias",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/meraki/",
    "lat": 43.36096,
    "lng": -5.842379,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "+34984393044",
    "level": "careful"
   },
   {
-   "id": "acsg:6187ea623e24",
+   "id": "acsg:meraki-pasteleria-inclusiva",
    "source": "acsg",
    "name": "Meraki Pastelería Inclusiva",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Concepcion, 2, 34440 Frómista, Palencia",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/meraki-pasteleria-inclusiva/",
    "lat": 42.26807,
    "lng": -4.403228,
    "types": [
     "Shop"
    ],
    "accredited": false,
+   "phone": "+34640889620",
    "level": "careful"
   },
   {
-   "id": "acsg:ec364652d1ec",
+   "id": "acsg:mercato-della-pescheria",
    "source": "acsg",
    "name": "Mercato Della Pescheria",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "412 Española Way, Miami Beach, FL 33139 Miami, Miami",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/mercato-della-pescheria/",
    "lat": 25.786806,
    "lng": -80.132238,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "+0013055345822",
    "level": "careful"
   },
   {
-   "id": "acsg:564d59a772e7",
+   "id": "acsg:mercato-hostaria-roma",
    "source": "acsg",
    "name": "Mercato Hostaria Roma",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Piazza Campo De' Fiori 53/55, 00186 Roma, Roma",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/mercato-hostaria-roma/",
    "lat": 41.89539,
    "lng": 12.472724,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "+390688972697",
    "level": "careful"
   },
   {
-   "id": "acsg:01ca4a97850b",
+   "id": "acsg:mercure-andorra",
    "source": "acsg",
    "name": "Mercure Andorra****",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Calle De la Roda, 10, AD500 Andorra La Vella, Andorra",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/mercure-andorra/",
    "lat": 42.50807,
    "lng": 1.526884,
    "types": [
     "Hotel"
    ],
    "accredited": false,
+   "phone": "+00376873602",
    "level": "careful"
   },
   {
-   "id": "acsg:f61959a1a4ac",
+   "id": "acsg:merendero-el-mijeno",
    "source": "acsg",
    "name": "Merendero El Mijeño",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Playa de la Araña, 1, 29000 Málaga, Málaga",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/merendero-el-mijeno/",
    "lat": 36.712333,
    "lng": -4.321359,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "+34952253546",
    "level": "careful"
   },
   {
-   "id": "acsg:62258d394af3",
+   "id": "acsg:merendero-de-covadonga",
    "source": "acsg",
    "name": "Merendero de Covadonga",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Lugar Covadonga 8. En la rotonda antes de subir a los Lagos de Covadonga, 33589 Cangas de Onís, Asturias",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/merendero-de-covadonga/",
    "lat": 43.308271,
    "lng": -5.050884,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "+34985846067",
    "level": "careful"
   },
   {
-   "id": "acsg:ba3881789cd0",
+   "id": "acsg:merfin",
    "source": "acsg",
    "name": "Merfín",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Calle Bartolomé, 22, 03560 El Campello, Alicante",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/merfin/",
    "lat": 38.422055,
    "lng": -0.391609,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "+34865646069",
    "level": "careful"
   },
   {
@@ -89948,17 +88806,18 @@
    "level": "careful"
   },
   {
-   "id": "acsg:c67a67974fdf",
+   "id": "acsg:merida",
    "source": "acsg",
    "name": "Mérida",
-   "address": null,
-   "website": "https://www.asociaciondeceliacos.org/establecimientos/",
+   "address": "Plaza Lérida, 2, 22004 Huesca, Huesca",
+   "website": "https://www.asociaciondeceliacos.org/establecimientos/merida/",
    "lat": 42.143625,
    "lng": -0.41659,
    "types": [
     "Restaurant"
    ],
    "accredited": false,
+   "phone": "34974995455",
    "level": "careful"
   },
   {
@@ -120275,6 +119134,1160 @@
    ],
    "accredited": false,
    "phone": "+35621230636",
+   "level": "careful"
+  },
+  {
+   "id": "nca:3938",
+   "source": "nca",
+   "name": "Dough Goat Bakery",
+   "address": "7 Ermer Rd, Salem, NH 03079",
+   "website": "https://nationalceliac.org/directory/listing/dough-goat-bakery",
+   "lat": 42.844757,
+   "lng": -71.222849,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3935",
+   "source": "nca",
+   "name": "All Day Cravings by Owasso Sweets",
+   "address": "11595 E 116th St N, Collinsville, OK 74021",
+   "website": "https://nationalceliac.org/directory/listing/all-day-cravings-by-owasso-sweets",
+   "lat": 36.32236,
+   "lng": -95.84752,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3930",
+   "source": "nca",
+   "name": "The Rabbit Hole",
+   "address": "3472 Mission Street, San Francisco, CA, USA",
+   "website": "https://nationalceliac.org/directory/listing/the-rabbit-hole",
+   "lat": 37.741215,
+   "lng": -122.423023,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3929",
+   "source": "nca",
+   "name": "Glucias",
+   "address": "91 Mineola Blvd, Mineola, NY 11501",
+   "website": "https://nationalceliac.org/directory/listing/glucias",
+   "lat": 40.741248,
+   "lng": -73.643097,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3928",
+   "source": "nca",
+   "name": "Bibibop Eddy Street Commons South Bend",
+   "address": "1234 N. Eddy Street, Suite 109, South Bend, IN 46617",
+   "website": "https://nationalceliac.org/directory/listing/bibibop-eddy-street-commons-south-bend",
+   "lat": 41.69211,
+   "lng": -86.237819,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3927",
+   "source": "nca",
+   "name": "Impact Williamsburg",
+   "address": "524 Driggs Ave. Brooklyn, New York, NY 11211",
+   "website": "https://nationalceliac.org/directory/listing/impact-williamsburg",
+   "lat": 40.717807,
+   "lng": -73.958593,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3926",
+   "source": "nca",
+   "name": "Impact Nomad",
+   "address": "1123 Broadway New York, NY 10010",
+   "website": "https://nationalceliac.org/directory/listing/impact-nomad",
+   "lat": 40.743399,
+   "lng": -73.992022,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3922",
+   "source": "nca",
+   "name": "Amaranth Gluten Free Bakery",
+   "address": "614 4th St, Lancaster, PA 17603",
+   "website": "https://nationalceliac.org/directory/listing/amaranth-gluten-free-bakery",
+   "lat": 40.032851,
+   "lng": -76.321962,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3919",
+   "source": "nca",
+   "name": "Joyfulls Bakery",
+   "address": "101 D South Owa Boulevard, Foley, AL, USA",
+   "website": "https://nationalceliac.org/directory/listing/joyfulls-bakery",
+   "lat": 30.374899,
+   "lng": -87.658653,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3918",
+   "source": "nca",
+   "name": "Kindler's",
+   "address": "14816 E Sprague Ave, Spokane Valley, WA 99216",
+   "website": "https://nationalceliac.org/directory/listing/kindlers",
+   "lat": 47.656756,
+   "lng": -117.207735,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3905",
+   "source": "nca",
+   "name": "Gluten Free By The Sea",
+   "address": "311 Judges Road 2A, Wilmington, NC, USA",
+   "website": "https://nationalceliac.org/directory/listing/gluten-free-by-the-sea",
+   "lat": 34.254292,
+   "lng": -77.856381,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3901",
+   "source": "nca",
+   "name": "Gluten OFF Bakery",
+   "address": "9729 Fair Oaks Blvd Ste A Fair Oaks, California 95628-7086",
+   "website": "https://nationalceliac.org/directory/listing/gluten-off-bakery",
+   "lat": 38.639579,
+   "lng": -121.279124,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3900",
+   "source": "nca",
+   "name": "Wauwatiki",
+   "address": "6502 W North Ave Wauwatosa, WI 53213",
+   "website": "https://nationalceliac.org/directory/listing/wauwatiki",
+   "lat": 43.060987,
+   "lng": -87.996393,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3899",
+   "source": "nca",
+   "name": "Posana Biltmore Park",
+   "address": "264 Thetford St, Asheville, NC 28803",
+   "website": "https://nationalceliac.org/directory/listing/posana-biltmore-park",
+   "lat": 35.484403,
+   "lng": -82.560198,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3888",
+   "source": "nca",
+   "name": "Kalamazoo Cookie Company",
+   "address": "4023 Douglas Ave, Kalamazoo, MI 49004",
+   "website": "https://nationalceliac.org/directory/listing/kalamazoo-cookie-company",
+   "lat": 42.330732,
+   "lng": -85.602035,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3886",
+   "source": "nca",
+   "name": "Little Sister",
+   "address": "2 Doyle Cove Rd, Rockport, MA 01966",
+   "website": "https://nationalceliac.org/directory/listing/little-sister",
+   "lat": 42.660106,
+   "lng": -70.618046,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3881",
+   "source": "nca",
+   "name": "Sunshine Bistro",
+   "address": "512 East Best Avenue, Coeur d'Alene, ID, USA",
+   "website": "https://nationalceliac.org/directory/listing/sunshine-bistro",
+   "lat": 47.700277,
+   "lng": -116.779233,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3880",
+   "source": "nca",
+   "name": "JP's Pastry Greenville",
+   "address": "215 E. Arlington Blvd., Suite A Greenville, North Carolina 27858",
+   "website": "https://nationalceliac.org/directory/listing/jps-pastry-greenville",
+   "lat": 35.588516,
+   "lng": -77.376256,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3879",
+   "source": "nca",
+   "name": "JP's Pastry Raleigh",
+   "address": "2310 Bale St Ste 104 Raleigh, North Carolina 27608-1795",
+   "website": "https://nationalceliac.org/directory/listing/jps-pastry-raleigh",
+   "lat": 35.812202,
+   "lng": -78.629456,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3878",
+   "source": "nca",
+   "name": "JP's Pastry Durham",
+   "address": "7072 NC Highway 751 Ste 108 Durham, North Carolina 27707-5736",
+   "website": "https://nationalceliac.org/directory/listing/jps-pastry-durham",
+   "lat": 35.91718,
+   "lng": -78.965293,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3877",
+   "source": "nca",
+   "name": "JP's Pastry Benson",
+   "address": "111 S Railroad St Benson, North Carolina 27504",
+   "website": "https://nationalceliac.org/directory/listing/jps-pastry-benson",
+   "lat": 35.380718,
+   "lng": -78.55032,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3869",
+   "source": "nca",
+   "name": "Bonne the Baker",
+   "address": "2 Cellu Dr Unit 107, Nashua, NH, United States, 03063",
+   "website": "https://nationalceliac.org/directory/listing/bonne-the-baker",
+   "lat": 42.797725,
+   "lng": -71.533772,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3868",
+   "source": "nca",
+   "name": "Smash Meals",
+   "address": "1917 Meadowview Pkwy, Suite 100, Kingsport, TN 37660",
+   "website": "https://nationalceliac.org/directory/listing/smash-meals",
+   "lat": 36.504981,
+   "lng": -82.56913,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3867",
+   "source": "nca",
+   "name": "Ruby Baking Co",
+   "address": "811 E. Yellowjacket Ln. Rockwall, Tx. 75087",
+   "website": "https://nationalceliac.org/directory/listing/ruby-baking-co",
+   "lat": 32.913012,
+   "lng": -96.453818,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3866",
+   "source": "nca",
+   "name": "The Well W Monroe St",
+   "address": "409 W Monroe St Austin, TX 78704",
+   "website": "https://nationalceliac.org/directory/listing/the-well-w-monroe-st",
+   "lat": 30.248726,
+   "lng": -97.756935,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3865",
+   "source": "nca",
+   "name": "The Well Brazos St",
+   "address": "501 Brazos St Austin, TX 78701",
+   "website": "https://nationalceliac.org/directory/listing/the-well-brazos-st",
+   "lat": 30.266923,
+   "lng": -97.744176,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3864",
+   "source": "nca",
+   "name": "The Well Bee Caves Road",
+   "address": "6317 Bee Caves Road, Suite 200 Austin, TX 78746",
+   "website": "https://nationalceliac.org/directory/listing/the-well-bee-caves-road",
+   "lat": 30.296129,
+   "lng": -97.835461,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3863",
+   "source": "nca",
+   "name": "The Well West 2nd St",
+   "address": "440 W 2nd Street Austin, TX 78701",
+   "website": "https://nationalceliac.org/directory/listing/the-well-west-2nd-st",
+   "lat": 30.265604,
+   "lng": -97.750882,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3857",
+   "source": "nca",
+   "name": "Chicked Out Nuggz",
+   "address": "997 Sandy Lane Warwick RI 02889",
+   "website": "https://nationalceliac.org/directory/listing/chicked-out-nuggz",
+   "lat": 41.706699,
+   "lng": -71.418847,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3856",
+   "source": "nca",
+   "name": "Disco Chicken & Donuts",
+   "address": "2201 Kerns Rising Way #120 Located inside Kearns Food Hall Knoxville, TN 37920",
+   "website": "https://nationalceliac.org/directory/listing/disco-chicken-donuts",
+   "lat": 35.953422,
+   "lng": -83.917269,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3819",
+   "source": "nca",
+   "name": "Tru Pizza Wyandotte",
+   "address": "3144 Biddle Avenue, Wyandotte, MI 48192",
+   "website": "https://nationalceliac.org/directory/listing/tru-pizza-wyandotte",
+   "lat": 42.201582,
+   "lng": -83.152968,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3818",
+   "source": "nca",
+   "name": "Tru Pizza Plymouth",
+   "address": "41116 Five Mile Rd Plymouth, MI 48170",
+   "website": "https://nationalceliac.org/directory/listing/tru-pizza-plymouth",
+   "lat": 42.395901,
+   "lng": -83.452909,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3817",
+   "source": "nca",
+   "name": "The Guardian Bake Shop",
+   "address": "2095 East 17th Street Idaho Falls, ID 83404",
+   "website": "https://nationalceliac.org/directory/listing/the-guardian-bake-shop",
+   "lat": 43.483027,
+   "lng": -111.994053,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3816",
+   "source": "nca",
+   "name": "Teocalli Cocina LoHi",
+   "address": "1575 Boulder St Denver, CO 80211",
+   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-lohi",
+   "lat": 39.759241,
+   "lng": -105.013503,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3815",
+   "source": "nca",
+   "name": "Teocalli Cocina Longmont",
+   "address": "460 Main St Longmont, CO 80501",
+   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-longmont",
+   "lat": 40.166913,
+   "lng": -105.104763,
+   "types": [],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3814",
+   "source": "nca",
+   "name": "Teocalli Cocina Arvada",
+   "address": "5770 Olde Wadsworth Blvd Arvada, CO 80002-2549",
+   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-arvada",
+   "lat": 39.801729,
+   "lng": -105.083717,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3813",
+   "source": "nca",
+   "name": "Teocalli Cocina Lafayette",
+   "address": "103 N. Public Rd. Unit C. Lafayette, CO 80026",
+   "website": "https://nationalceliac.org/directory/listing/teocalli-cocina-lafayette",
+   "lat": 39.998437,
+   "lng": -105.093226,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3811",
+   "source": "nca",
+   "name": "Quiero Arepas Avanti Boulder",
+   "address": "1401 Pearl Street Boulder, CO 80302",
+   "website": "https://nationalceliac.org/directory/listing/quiero-arepas-avanti-boulder",
+   "lat": 40.018694,
+   "lng": -105.279702,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3810",
+   "source": "nca",
+   "name": "Quiero Arepas Avanti Denver",
+   "address": "3200 N Pecos St Denver, CO 80211",
+   "website": "https://nationalceliac.org/directory/listing/quiero-arepas-avanti-denver",
+   "lat": 39.762265,
+   "lng": -105.008705,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3803",
+   "source": "nca",
+   "name": "Quiero Arepas Pearl St Denver",
+   "address": "1859 South Pearl Street, Denver, CO, USA",
+   "website": "https://nationalceliac.org/directory/listing/quiero-arepas",
+   "lat": 39.682908,
+   "lng": -104.983338,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3799",
+   "source": "nca",
+   "name": "Rocky Mountain Tap & Garden",
+   "address": "1071 Courtesy Road Louisville, CO 80027",
+   "website": "https://nationalceliac.org/directory/listing/rocky-mountain-tap-garden",
+   "lat": 39.980488,
+   "lng": -105.131573,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3785",
+   "source": "nca",
+   "name": "A La Mode",
+   "address": "159 Liberty St, Southington, CT 06489",
+   "website": "https://nationalceliac.org/directory/listing/a-la-mode-1",
+   "lat": 41.598761,
+   "lng": -72.883402,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3784",
+   "source": "nca",
+   "name": "Faith Cafe",
+   "address": "106 CT-66 E Columbia, CT 06237",
+   "website": "https://nationalceliac.org/directory/listing/faith-cafe",
+   "lat": 41.717711,
+   "lng": -72.264524,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3783",
+   "source": "nca",
+   "name": "Kitchen by Melissa",
+   "address": "1891 Post Rd, Fairfield, CT 06824",
+   "website": "https://nationalceliac.org/directory/listing/kitchen-by-melissa",
+   "lat": 41.140534,
+   "lng": -73.267473,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3782",
+   "source": "nca",
+   "name": "Teff",
+   "address": "84 West Park Place (Columbus Park) Stamford, Connecticut 06902",
+   "website": "https://nationalceliac.org/directory/listing/teff",
+   "lat": 41.053145,
+   "lng": -73.544387,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3781",
+   "source": "nca",
+   "name": "Catch a Healthy Habit",
+   "address": "39 Unquowa Road, Fairfield, CT, 06824",
+   "website": "https://nationalceliac.org/directory/listing/catch-a-healthy-habit",
+   "lat": 41.141989,
+   "lng": -73.259484,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3780",
+   "source": "nca",
+   "name": "Botanika",
+   "address": "424 Main St, Ridgefield, CT 06877",
+   "website": "https://nationalceliac.org/directory/listing/botanika",
+   "lat": 41.282059,
+   "lng": -73.50072,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3779",
+   "source": "nca",
+   "name": "Rizzo's Pizza Tub",
+   "address": "2411 Whitney Avenue Hamden, Ct 06518",
+   "website": "https://nationalceliac.org/directory/listing/rizzos-pizza-tub",
+   "lat": 41.385169,
+   "lng": -72.903494,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3778",
+   "source": "nca",
+   "name": "Moo Over",
+   "address": "6380 W Jefferson Blvd, Fort Wayne, IN 46804",
+   "website": "https://nationalceliac.org/directory/listing/moo-over",
+   "lat": 41.056292,
+   "lng": -85.228827,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3777",
+   "source": "nca",
+   "name": "Goop Kitchen South Bay @ The Works Food Hall",
+   "address": "710 South Allied Way El Segundo, CA 90245",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-south-bay-the-works-food-hall",
+   "lat": 33.906817,
+   "lng": -118.393126,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3776",
+   "source": "nca",
+   "name": "Goop Kitchen Studio City @ Door Dash Kitchen",
+   "address": "5643 Lankershim Blvd North Hollywood, CA 91601",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-studio-city",
+   "lat": 34.17339,
+   "lng": -118.382661,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3775",
+   "source": "nca",
+   "name": "Goop Kitchen Venice Beach @ Colony Cooks",
+   "address": "401 Lincoln Blvd Venice, CA 90291",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-venice-beach",
+   "lat": 34.000584,
+   "lng": -118.469428,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3774",
+   "source": "nca",
+   "name": "Goop Kitchen Sunnyvale",
+   "address": "1026 W. Evelyn Ave Sunnyvale, CA 94086",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-sunnyvale",
+   "lat": 37.383122,
+   "lng": -122.048671,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3773",
+   "source": "nca",
+   "name": "Goop Kitchen Silver Lake",
+   "address": "1411 Sunset Blvd, Los Angeles, CA 90026",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-silver-lake",
+   "lat": 34.074485,
+   "lng": -118.270183,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3772",
+   "source": "nca",
+   "name": "Goop Kitchen Santa Monica @ Colony Cooks",
+   "address": "11419 Santa Monica Blvd Los Angeles, CA 90025",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-santa-monica",
+   "lat": 34.045833,
+   "lng": -118.454159,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3771",
+   "source": "nca",
+   "name": "Goop Kitchen Robertson @ Beverly Hills Bites",
+   "address": "8600 W Pico Blvd Los Angeles, CA 90035",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-robertson-beverly-hills-bites",
+   "lat": 34.053435,
+   "lng": -118.381286,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3770",
+   "source": "nca",
+   "name": "Goop Kitchen Pasadena",
+   "address": "1060 E Colorado Blvd Pasadena, CA 91106",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-pasadena",
+   "lat": 34.145732,
+   "lng": -118.131098,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3769",
+   "source": "nca",
+   "name": "Goop Kitchen NYC Midtown West",
+   "address": "245 W 46th St. New York, NY 10036",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-nyc-midtown-west",
+   "lat": 40.759758,
+   "lng": -73.989937,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3768",
+   "source": "nca",
+   "name": "Goop Kitchen Larchmont",
+   "address": "615 N Western Ave Los Angeles, CA 90004",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-larchmont",
+   "lat": 34.082255,
+   "lng": -118.311938,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3767",
+   "source": "nca",
+   "name": "Goop Kitchen Costa Mesa",
+   "address": "1750 Newport Blvd Costa Mesa, CA 92627",
+   "website": "https://nationalceliac.org/directory/listing/goop-kitchen-cosa-mesa",
+   "lat": 33.638966,
+   "lng": -117.922927,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "nca:3766",
+   "source": "nca",
+   "name": "Rebel Rise",
+   "address": "11039 Elm St Rockbrook Village, Omaha NE 68144",
+   "website": "https://nationalceliac.org/directory/listing/rebel-rise",
+   "lat": 41.232472,
+   "lng": -96.087665,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "community"
+  },
+  {
+   "id": "joinville:62f12fcf5471",
+   "source": "joinville",
+   "name": "Café Marques",
+   "address": "Rua Marques de Olinda, 1097, Joinville",
+   "website": "https://www.instagram.com/cafe_marques/",
+   "lat": -26.2727827,
+   "lng": -48.8628203,
+   "types": [
+    "Cafe"
+   ],
+   "accredited": false,
+   "phone": "(47) 3025-5303",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:4ce702cc5d5f",
+   "source": "joinville",
+   "name": "Cheirinho de Café By Don Edu",
+   "address": "Rua Camboriú, 160, Joinville",
+   "website": "https://acelbrajoinville.com.br/onde-comer-e-comprar/",
+   "lat": -26.3061049,
+   "lng": -48.8625228,
+   "types": [
+    "Cafe"
+   ],
+   "accredited": false,
+   "phone": "(47) 98808-6365",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:acd3b82b3079",
+   "source": "joinville",
+   "name": "Cheiro de Café By Don Edu",
+   "address": "Rua Rolf Colin, 109 – Sala 13, Joinville",
+   "website": "https://www.instagram.com/cheirodecafebydonedu/",
+   "lat": -26.2926763,
+   "lng": -48.8465867,
+   "types": [
+    "Cafe"
+   ],
+   "accredited": false,
+   "phone": "(47) 98808-6365",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:88fdf6cc2420",
+   "source": "joinville",
+   "name": "Delicias da Fê",
+   "address": "Rua João Ravache, 341, Joinville",
+   "website": "https://www.instagram.com/deliciasda.fe/",
+   "lat": -26.2670852,
+   "lng": -48.8536692,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 98433-0024",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:8f76cbf32db9",
+   "source": "joinville",
+   "name": "Di Mangiare",
+   "address": "Rua Joinville, 13490, Joinville",
+   "website": "https://www.instagram.com/dimangiare/",
+   "lat": -26.2120258,
+   "lng": -48.9051729,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99751-5347",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:a889c2537a85",
+   "source": "joinville",
+   "name": "Digno Atelier",
+   "address": "Rua Eugênio Eduardo Welter, 147, Joinville",
+   "website": "https://www.instagram.com/digno.atelier/",
+   "lat": -26.3495482,
+   "lng": -48.8559322,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 98814-8123",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:6d85aa4a06f2",
+   "source": "joinville",
+   "name": "Ecatarina Gluten Free",
+   "address": "Rua Otto Boehm, 856, Joinville",
+   "website": "https://www.instagram.com/e_glutenfree/",
+   "lat": -26.3030849,
+   "lng": -48.8591966,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 3433-8045",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:e8dd58a8152a",
+   "source": "joinville",
+   "name": "Felizze Trattoria e Fornearia",
+   "address": "Rua Visconde de Taunay, 240 – Centro, Joinville",
+   "website": "https://www.instagram.com/felizzejoinville/",
+   "lat": -26.3029775,
+   "lng": -48.8498797,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "phone": "(47) 99104-5379",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:918f026541e2",
+   "source": "joinville",
+   "name": "Franguini.Com",
+   "address": "Rua Pedro Mariano de Borba, 95, Joinville",
+   "website": "https://www.instagram.com/pizzariafranguini.comsemgluten/",
+   "lat": -26.27007,
+   "lng": -48.8871606,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99222-5363",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:b94acba8b090",
+   "source": "joinville",
+   "name": "Godisco",
+   "address": "Av. Getúlio Vargas, 377, Joinville",
+   "website": "https://www.instagram.com/godisco.joinville/",
+   "lat": -26.3108147,
+   "lng": -48.8453273,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99101-1055",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:7153b831f009",
+   "source": "joinville",
+   "name": "Mundo Fit Confeitaria",
+   "address": "Rua Lages, 766, Joinville",
+   "website": "https://www.instagram.com/mundofit_confeitaria/",
+   "lat": -26.2966046,
+   "lng": -48.8512221,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "phone": "(47) 98907-0677",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:bcf59a634ecd",
+   "source": "joinville",
+   "name": "No Espaço Fit",
+   "address": "Rua Otto Pfuetzenreuter, 231 – Sala 04, Joinville",
+   "website": "https://www.instagram.com/noespacofit/",
+   "lat": -26.2715816,
+   "lng": -48.8724075,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99721-2202",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:065cab774798",
+   "source": "joinville",
+   "name": "Vera Produtos Naturais",
+   "address": "R.Dr. Plácido Olimpio de Oliveira, 1272, Joinville",
+   "website": "https://www.instagram.com/vera_produtosnaturais/",
+   "lat": -26.3111731,
+   "lng": -48.8473215,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99737-5871",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:f0f49277f32e",
+   "source": "joinville",
+   "name": "Veritá",
+   "address": "Rua Orestes Guimarães, 480, Joinville",
+   "website": "https://www.instagram.com/veritasaudaveljoinville/",
+   "lat": -26.29333,
+   "lng": -48.845498,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 3027-5351",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:94c38b02c4da",
+   "source": "joinville",
+   "name": "Jack Burguer",
+   "address": "Rua Florianópolis, 2035, Joinville",
+   "website": "https://www.instagram.com/jackburgerglutenfree/",
+   "lat": -26.331367,
+   "lng": -48.824525,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "phone": "(47) 99936-7765",
+   "level": "community"
+  },
+  {
+   "id": "joinville:dd039ebc7f28",
+   "source": "joinville",
+   "name": "Felizze Cozinha Inclusiva",
+   "address": "Rua Arthur Gumz, 693 (Jantar), Jaraguá do Sul",
+   "website": "https://www.instagram.com/felizze.cozinhainclusiva/",
+   "lat": -26.500857,
+   "lng": -49.084258,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 98488-3879",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:415c4d2674a8",
+   "source": "joinville",
+   "name": "Felizze Grill",
+   "address": "Av. Prefeito Waldemar Grubba, 1317, Jaraguá do Sul",
+   "website": "https://www.instagram.com/felizzegrill/",
+   "lat": -26.478351,
+   "lng": -49.068661,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "phone": "(47) 98488-3879",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:f4842568234e",
+   "source": "joinville",
+   "name": "Gaia Café e Empório",
+   "address": "Rua Hermann Weege, 950, Pomerode",
+   "website": "https://www.instagram.com/gaiacafeemporio/",
+   "lat": -26.731153,
+   "lng": -49.171835,
+   "types": [
+    "Cafe"
+   ],
+   "accredited": false,
+   "phone": "(47) 99232-8723",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:09c27ca2a6d0",
+   "source": "joinville",
+   "name": "Nou Gluten Centro",
+   "address": "Rua Barão do Rio Branco, 611 – Sala 02, Jaraguá do Sul",
+   "website": "https://www.instagram.com/nouglutencentro/",
+   "lat": -26.491437,
+   "lng": -49.077417,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99181-2030",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:e25ed7c9568d",
+   "source": "joinville",
+   "name": "Nou Gluten Barra",
+   "address": "Rua Angelo Rubini, 1079, Jaraguá do Sul",
+   "website": "https://www.instagram.com/nouglutenbarra/",
+   "lat": -26.512859,
+   "lng": -49.120159,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99109-5852",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:d10736ca6fbf",
+   "source": "joinville",
+   "name": "Panfit",
+   "address": "Rua José Emmendoerfer, 1837, Jaraguá do Sul",
+   "website": "https://www.instagram.com/panfit7/",
+   "lat": -26.494802,
+   "lng": -49.089003,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99703-7045",
+   "level": "careful"
+  },
+  {
+   "id": "joinville:b68ec118b87f",
+   "source": "joinville",
+   "name": "Pãonelli",
+   "address": "Rua Ambrósio Pinter, 69, Jaraguá do Sul",
+   "website": "https://www.instagram.com/paonelli/",
+   "lat": -26.491202,
+   "lng": -49.074273,
+   "types": [],
+   "accredited": false,
+   "phone": "(47) 99107-7736",
    "level": "careful"
   },
   {
