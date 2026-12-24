@@ -1,48 +1,48 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T12:47:01Z",
+ "generatedAt": "2026-12-24T12:47:01Z",
  "sources": [
   {
    "name": "Celíacs de Catalunya",
    "url": "https://celiacscatalunya.org/es/establecimientos-acreditados/",
    "id": "celiacscatalunya",
-   "count": 537,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "count": 548,
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "FACE (Federación de Asociaciones de Celíacos de España)",
    "url": "https://celiacos.org/que-hacemos/face-restauracion-sin-gluten/restaurantes-2/",
    "id": "face",
    "count": 33,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "Glutiscan",
    "url": "https://glutiscan.app",
    "id": "curated",
    "count": 43,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "Coeliac UK",
    "url": "https://www.coeliac.org.uk/gluten-free-accredited-venues/",
    "id": "coeliacuk",
    "count": 845,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "Gluten-Free Food Program (GF Finder)",
    "url": "https://gf-finder.com/gluten-free-restaurants/",
    "id": "gffp",
    "count": 21,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "Asociación de Celiacos y Sensibles al Gluten",
    "url": "https://www.asociaciondeceliacos.org/establecimientos/",
    "id": "acsg",
    "count": 6726,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "National Celiac Association",
@@ -56,21 +56,21 @@
    "url": "https://www.coeliaque.quebec/fr/manger-a-lexterieur",
    "id": "quebec",
    "count": 3,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "Кухня без глютена",
    "url": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
    "id": "russia",
    "count": 8,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   },
   {
    "name": "ACELBRA Joinville",
    "url": "https://acelbrajoinville.com.br/onde-comer-e-comprar/",
    "id": "joinville",
    "count": 22,
-   "updatedAt": "2026-12-23T12:47:01Z"
+   "updatedAt": "2026-12-24T12:47:01Z"
   }
  ],
  "places": [
@@ -976,6 +976,23 @@
    "accredited": true
   },
   {
+   "id": "celiacscatalunya:19474",
+   "source": "celiacscatalunya",
+   "name": "BUON APPETITO SENZA GLUTINE Restaurant",
+   "address": "Avinguda del Marquès de l'Argentera, 19, Local 2",
+   "zip": "08003",
+   "phone": "937 211 833",
+   "email": "senzaglutine@buonappetito.es",
+   "website": "http://www.buonappetito.es",
+   "note": null,
+   "lat": 41.3850366,
+   "lng": 2.1849582,
+   "types": [
+    "Restaurante"
+   ],
+   "accredited": true
+  },
+  {
    "id": "celiacscatalunya:17335",
    "source": "celiacscatalunya",
    "name": "BYE BYE BLAT FLECA DEGUSTACIO Cafeteria",
@@ -1265,6 +1282,23 @@
    "accredited": true
   },
   {
+   "id": "celiacscatalunya:19476",
+   "source": "celiacscatalunya",
+   "name": "CARAM’ELLA",
+   "address": "Carrer de Llull, 246",
+   "zip": "08005",
+   "phone": null,
+   "email": "info@caram-ella.com",
+   "website": "https://www.instagram.com/caramellagf/",
+   "note": null,
+   "lat": 41.403445,
+   "lng": 2.2055627,
+   "types": [
+    "Obrador"
+   ],
+   "accredited": true
+  },
+  {
    "id": "celiacscatalunya:17297",
    "source": "celiacscatalunya",
    "name": "CARAN GLUTEN FREE Obrador",
@@ -1346,6 +1380,23 @@
    "lng": 0.5217646,
    "types": [
     "Carnicería"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "celiacscatalunya:19472",
+   "source": "celiacscatalunya",
+   "name": "CARPAU Cafeteria",
+   "address": "Carrer de la Creu de Cames, s/n",
+   "zip": "43800",
+   "phone": null,
+   "email": "carpauscp@gmail.com",
+   "website": null,
+   "note": null,
+   "lat": 41.2884183,
+   "lng": 1.2465425,
+   "types": [
+    "Cafetería"
    ],
    "accredited": true
   },
@@ -2676,6 +2727,23 @@
    "accredited": true
   },
   {
+   "id": "celiacscatalunya:19456",
+   "source": "celiacscatalunya",
+   "name": "ÉQLIBRE Obrador",
+   "address": "Passatge de Can Roibas, 2",
+   "zip": "08349",
+   "phone": "935220416",
+   "email": "bonjour@eqlibre.bio",
+   "website": "http://www.eqlibre.bio",
+   "note": null,
+   "lat": 41.5212803,
+   "lng": 2.4021918,
+   "types": [
+    "Obrador"
+   ],
+   "accredited": true
+  },
+  {
    "id": "celiacscatalunya:17147",
    "source": "celiacscatalunya",
    "name": "ES CACTUS Restaurante",
@@ -3318,6 +3386,23 @@
    "lng": 2.1820834,
    "types": [
     "Restauración colectiva y ocio"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "celiacscatalunya:19470",
+   "source": "celiacscatalunya",
+   "name": "GULA SANA Obrador",
+   "address": "Carrer de la Diputació, 187",
+   "zip": "08011",
+   "phone": "930 245 235",
+   "email": "hola@gulasana.com",
+   "website": "http://@gulasanaglutenfree",
+   "note": null,
+   "lat": 41.3855185,
+   "lng": 2.1603564,
+   "types": [
+    "Obrador"
    ],
    "accredited": true
   },
@@ -4731,6 +4816,23 @@
    "accredited": true
   },
   {
+   "id": "celiacscatalunya:19468",
+   "source": "celiacscatalunya",
+   "name": "LA TAGLIATELLA CC SPLAU Restaurante",
+   "address": "CC Splau, Avinguda Baix Llobregat, s/n",
+   "zip": "08940",
+   "phone": "934 719 253",
+   "email": null,
+   "website": "http://www.latagliatella.es",
+   "note": null,
+   "lat": 41.3504118,
+   "lng": 2.0702766,
+   "types": [
+    "Restaurante"
+   ],
+   "accredited": true
+  },
+  {
    "id": "celiacscatalunya:16893",
    "source": "celiacscatalunya",
    "name": "LA TAGLIATELLA CC VIA SABADELL Restaurante",
@@ -5184,6 +5286,23 @@
    "note": null,
    "lat": 37.3860983,
    "lng": -5.9728833,
+   "types": [
+    "Restaurante"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "celiacscatalunya:19466",
+   "source": "celiacscatalunya",
+   "name": "LA TAGLIATELLA MOLLERUSSA GENERALITAT Restaurante",
+   "address": "av/ Generalitat, 22",
+   "zip": "25230",
+   "phone": "973603535",
+   "email": null,
+   "website": "http://www.latagliatella.es",
+   "note": null,
+   "lat": 41.631348,
+   "lng": 0.8970448,
    "types": [
     "Restaurante"
    ],
@@ -9152,6 +9271,23 @@
    "accredited": true
   },
   {
+   "id": "celiacscatalunya:19464",
+   "source": "celiacscatalunya",
+   "name": "XOCOX Obrador",
+   "address": "Carrer de les cosidores, 2",
+   "zip": "08319",
+   "phone": null,
+   "email": "hola@postresingluten.es",
+   "website": null,
+   "note": null,
+   "lat": 41.592063,
+   "lng": 2.3984352,
+   "types": [
+    "Obrador"
+   ],
+   "accredited": true
+  },
+  {
    "id": "celiacscatalunya:17570",
    "source": "celiacscatalunya",
    "name": "XOPO Restaurant",
@@ -9165,6 +9301,57 @@
    "lng": 2.157382,
    "types": [
     "Restaurante"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "celiacscatalunya:19462",
+   "source": "celiacscatalunya",
+   "name": "XURRERIA CAN VERNET Obrador",
+   "address": "Carrer del Comte Borrell, 294",
+   "zip": "08029",
+   "phone": "616 092 120",
+   "email": null,
+   "website": null,
+   "note": null,
+   "lat": 41.3895299,
+   "lng": 2.1466831,
+   "types": [
+    "Obrador"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "celiacscatalunya:19460",
+   "source": "celiacscatalunya",
+   "name": "ZENTRAL: SPECIALTY COFFEE AND BAKERY (Take Away) Cafeteria",
+   "address": "Travessera de Gràcia, 273, Bajos, Local 1",
+   "zip": "08025",
+   "phone": "932849272",
+   "email": null,
+   "website": "https://www.instagram.com/zentralcoffee/",
+   "note": null,
+   "lat": 41.4051634,
+   "lng": 2.163668,
+   "types": [
+    "Cafetería"
+   ],
+   "accredited": true
+  },
+  {
+   "id": "celiacscatalunya:19458",
+   "source": "celiacscatalunya",
+   "name": "ZERO GLUTEN ADN SISTARE Obrador",
+   "address": "Carrer de Josep Sardà i Cailà, s/n",
+   "zip": "43201",
+   "phone": null,
+   "email": "info@fornsistare.com",
+   "website": "https://www.instagram.com/adnsistare/?hl=es",
+   "note": null,
+   "lat": 41.1568192,
+   "lng": 1.1034507,
+   "types": [
+    "Obrador"
    ],
    "accredited": true
   },
