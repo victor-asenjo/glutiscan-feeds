@@ -1,48 +1,48 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T12:47:01Z",
+ "generatedAt": "2026-12-25T12:47:02Z",
  "sources": [
   {
    "name": "Celíacs de Catalunya",
    "url": "https://celiacscatalunya.org/es/establecimientos-acreditados/",
    "id": "celiacscatalunya",
    "count": 548,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "FACE (Federación de Asociaciones de Celíacos de España)",
    "url": "https://celiacos.org/que-hacemos/face-restauracion-sin-gluten/restaurantes-2/",
    "id": "face",
    "count": 33,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "Glutiscan",
    "url": "https://glutiscan.app",
    "id": "curated",
    "count": 43,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "Coeliac UK",
    "url": "https://www.coeliac.org.uk/gluten-free-accredited-venues/",
    "id": "coeliacuk",
    "count": 845,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "Gluten-Free Food Program (GF Finder)",
    "url": "https://gf-finder.com/gluten-free-restaurants/",
    "id": "gffp",
    "count": 21,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "Asociación de Celiacos y Sensibles al Gluten",
    "url": "https://www.asociaciondeceliacos.org/establecimientos/",
    "id": "acsg",
    "count": 6726,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "National Celiac Association",
@@ -56,21 +56,21 @@
    "url": "https://www.coeliaque.quebec/fr/manger-a-lexterieur",
    "id": "quebec",
    "count": 3,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "Кухня без глютена",
    "url": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
    "id": "russia",
    "count": 8,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   },
   {
    "name": "ACELBRA Joinville",
    "url": "https://acelbrajoinville.com.br/onde-comer-e-comprar/",
    "id": "joinville",
    "count": 22,
-   "updatedAt": "2026-12-24T12:47:01Z"
+   "updatedAt": "2026-12-25T12:47:02Z"
   }
  ],
  "places": [
