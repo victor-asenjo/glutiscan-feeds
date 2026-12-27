@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T18:47:01.270485Z",
+ "generatedAt": "2026-12-27T00:47:01.721033Z",
  "sources": [
   {
    "id": "celiacos",
@@ -49,7 +49,7 @@
    "name": "FDA (USA)",
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "ok": true,
-   "count": 3
+   "count": 2
   }
  ],
  "items": [
@@ -195,17 +195,6 @@
    "kind": "news",
    "lang": "es",
    "publishedAt": "2026-12-04T12:30:44Z"
-  },
-  {
-   "id": "fda:http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-   "title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
-   "summary": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or…",
-   "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-   "source": "FDA (USA)",
-   "sourceId": "fda",
-   "kind": "alert",
-   "lang": "en",
-   "publishedAt": "2026-12-04T05:00:00Z"
   },
   {
    "id": "celiacos:https://celiacos.org/bases-legales-calendario-de-adviento-face-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bases-legales-calendario-de-adviento-face-2026",
