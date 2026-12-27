@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T12:47:01Z",
+ "generatedAt": "2026-12-27T19:48:19Z",
  "sources": [
   {
    "name": "Celíacs de Catalunya",
@@ -20,8 +20,8 @@
    "name": "Glutiscan",
    "url": "https://glutiscan.app",
    "id": "curated",
-   "count": 43,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "count": 59,
+   "updatedAt": "2026-12-27T19:48:19Z"
   },
   {
    "name": "Coeliac UK",
@@ -56,7 +56,7 @@
    "url": "https://www.coeliaque.quebec/fr/manger-a-lexterieur",
    "id": "quebec",
    "count": 3,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-27T19:48:19Z"
   },
   {
    "name": "Кухня без глютена",
@@ -23231,47 +23231,6 @@
    "accredited": true
   },
   {
-   "id": "quebec:4dc4cb7b9687",
-   "source": "quebec",
-   "name": "Cantine Panella sans gluten",
-   "address": "515 rue St-Zotique Est, Montréal",
-   "website": "https://www.panella.ca/",
-   "lat": 45.536639,
-   "lng": -73.607698,
-   "types": [
-    "Bakery",
-    "Restaurant"
-   ],
-   "accredited": true,
-   "phone": "514-236-8658"
-  },
-  {
-   "id": "quebec:986169a6d1a6",
-   "source": "quebec",
-   "name": "Mako Foods",
-   "address": "4200 chemin de la Savane, Saint-Hubert",
-   "website": "http://www.makofoods.ca",
-   "lat": 45.512388,
-   "lng": -73.432626,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true,
-   "phone": "514-400-3699"
-  },
-  {
-   "id": "quebec:1acd4c9a9717",
-   "source": "quebec",
-   "name": "Parc Sans Gluten",
-   "address": "4050 Av. du Parc-La Fontaine, Montréal",
-   "website": "https://parcsansgluten.com/",
-   "lat": 45.524407,
-   "lng": -73.572697,
-   "types": [],
-   "accredited": true,
-   "phone": "438-476-0648"
-  },
-  {
    "id": "russia:5c5788ef02e9",
    "source": "russia",
    "name": "NOSUGAR Bakery",
@@ -23376,6 +23335,47 @@
     "Cafe"
    ],
    "accredited": true
+  },
+  {
+   "id": "quebec:4dc4cb7b9687",
+   "source": "quebec",
+   "name": "Cantine Panella sans gluten",
+   "address": "515 rue St-Zotique Est, Montréal",
+   "website": "https://www.panella.ca/",
+   "lat": 45.536639,
+   "lng": -73.607698,
+   "types": [
+    "Bakery",
+    "Restaurant"
+   ],
+   "accredited": true,
+   "phone": "514-236-8658"
+  },
+  {
+   "id": "quebec:986169a6d1a6",
+   "source": "quebec",
+   "name": "Mako Foods",
+   "address": "4200 chemin de la Savane, Saint-Hubert",
+   "website": "http://www.makofoods.ca",
+   "lat": 45.512388,
+   "lng": -73.432626,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true,
+   "phone": "514-400-3699"
+  },
+  {
+   "id": "quebec:1acd4c9a9717",
+   "source": "quebec",
+   "name": "Parc Sans Gluten",
+   "address": "4050 Av. du Parc-La Fontaine, Montréal",
+   "website": "https://parcsansgluten.com/",
+   "lat": 45.524407,
+   "lng": -73.572697,
+   "types": [],
+   "accredited": true,
+   "phone": "438-476-0648"
   },
   {
    "id": "acsg:20a",
@@ -121267,6 +121267,296 @@
    "lng": 139.662003,
    "types": [
     "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:bambis-madrid",
+   "source": "curated",
+   "name": "Bambis",
+   "address": "Calle de las Infantas, 10, Madrid",
+   "zip": "28004",
+   "phone": "+34915748366",
+   "email": null,
+   "website": "https://bambis.es/",
+   "note": "Restaurante y coctelería con toda la carta sin gluten. Abierto a finales de 2026: confirma al llegar.",
+   "lat": 40.4207696,
+   "lng": -3.7002834,
+   "types": [
+    "Restaurant",
+    "Bar"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:cafe-bar-duque-de-alba-madrid",
+   "source": "curated",
+   "name": "Café Bar Duque de Alba",
+   "address": "C/ del Duque de Alba, 15, Madrid",
+   "zip": "28012",
+   "phone": "+34914296865",
+   "email": null,
+   "website": "https://www.facebook.com/barduquedealba/",
+   "note": "Bar de tapas y bocadillos 100 % sin gluten, según el propio local. Confirma al llegar.",
+   "lat": 40.4115443,
+   "lng": -3.7068794,
+   "types": [
+    "Bar",
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:frankie-burgers-ponzano-madrid",
+   "source": "curated",
+   "name": "Frankie Burgers Ponzano",
+   "address": "C/ de Ponzano, 46, Madrid",
+   "zip": "28003",
+   "phone": "+34913928233",
+   "email": null,
+   "website": "https://frankieburgers.es/locales/madrid-ponzano/",
+   "note": "Hamburguesería con gluten en cocina. Tiene pan sin gluten y zonas de preparación separadas, según el propio local. Di que eres celíaco y pregunta por la freidora de las patatas.",
+   "lat": 40.4404569,
+   "lng": -3.6990487,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:frankie-burgers-espronceda-madrid",
+   "source": "curated",
+   "name": "Frankie Burgers Espronceda",
+   "address": "C/ de Espronceda, 17, Madrid",
+   "zip": "28003",
+   "phone": "+34914250335",
+   "email": null,
+   "website": "https://frankieburgers.es/locales/madrid-espronceda/",
+   "note": "Hamburguesería con gluten en cocina. Tiene pan sin gluten y zonas de preparación separadas, según el propio local. Di que eres celíaco y pregunta por la freidora de las patatas.",
+   "lat": 40.4407314,
+   "lng": -3.6974178,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:frankie-burgers-lagasca-madrid",
+   "source": "curated",
+   "name": "Frankie Burgers Lagasca",
+   "address": "C/ de Lagasca, 33, Madrid",
+   "zip": "28001",
+   "phone": "+34910561587",
+   "email": null,
+   "website": "https://frankieburgers.es/locales/lagasca/",
+   "note": "Hamburguesería con gluten en cocina. Tiene pan sin gluten y zonas de preparación separadas, según el propio local. Di que eres celíaco y pregunta por la freidora de las patatas.",
+   "lat": 40.4258181,
+   "lng": -3.6854493,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:frankie-burgers-alcala-de-henares",
+   "source": "curated",
+   "name": "Frankie Burgers Alcalá de Henares",
+   "address": "C/ Mayor, 3, Alcalá de Henares",
+   "zip": "28801",
+   "phone": "+34910170727",
+   "email": null,
+   "website": "https://frankieburgers.es/locales/alcala-de-henares/",
+   "note": "Hamburguesería con gluten en cocina. Tiene pan sin gluten y zonas de preparación separadas, según el propio local. Di que eres celíaco y pregunta por la freidora de las patatas.",
+   "lat": 40.4829836,
+   "lng": -3.3650979,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:lamonarracha-chamberi-madrid",
+   "source": "curated",
+   "name": "Lamonarracha Chamberí",
+   "address": "C/ de Alonso Cano, 53, Madrid",
+   "zip": "28003",
+   "phone": "+34910074327",
+   "email": null,
+   "website": "https://lamonarracha.com/restaurantes-madrid/",
+   "note": "Japonés con gluten en cocina (tempura, gyozas, soja). Pide la carta «no gluten»: sushi, sashimi y makis que se sirven sin salsa. Di que eres celíaco y pregunta por la contaminación cruzada.",
+   "lat": 40.4401955,
+   "lng": -3.6977501,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:lamonarracha-barrio-de-salamanca-madrid",
+   "source": "curated",
+   "name": "Lamonarracha Barrio de Salamanca",
+   "address": "C/ del Príncipe de Vergara, 78, Madrid",
+   "zip": "28006",
+   "phone": "+34912625079",
+   "email": null,
+   "website": "https://lamonarracha.com/restaurantes-madrid/",
+   "note": "Japonés con gluten en cocina (tempura, gyozas, soja). Pide la carta «no gluten»: sushi, sashimi y makis que se sirven sin salsa. Di que eres celíaco y pregunta por la contaminación cruzada.",
+   "lat": 40.4351597,
+   "lng": -3.6791577,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:lamonarracha-pozuelo",
+   "source": "curated",
+   "name": "Lamonarracha Pozuelo",
+   "address": "C/ Atenas, 2, Pozuelo de Alarcón",
+   "zip": "28224",
+   "phone": "+34910330581",
+   "email": null,
+   "website": "https://lamonarracha.com/restaurantes-madrid/",
+   "note": "Japonés con gluten en cocina (tempura, gyozas, soja). Pide la carta «no gluten»: sushi, sashimi y makis que se sirven sin salsa. Di que eres celíaco y pregunta por la contaminación cruzada.",
+   "lat": 40.4344422,
+   "lng": -3.7985835,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:lamonarracha-valencia",
+   "source": "curated",
+   "name": "Lamonarracha Valencia",
+   "address": "Carrer del Comte de Salvatierra, 11, València",
+   "zip": "46004",
+   "phone": "+34961051315",
+   "email": null,
+   "website": "https://lamonarracha.com/restaurantes-valencia/",
+   "note": "Japonés con gluten en cocina (tempura, gyozas, soja). Pide la carta «no gluten»: sushi, sashimi y makis que se sirven sin salsa. Di que eres celíaco y pregunta por la contaminación cruzada.",
+   "lat": 39.4705898,
+   "lng": -0.3687239,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:lamonarracha-valladolid",
+   "source": "curated",
+   "name": "Lamonarracha Valladolid",
+   "address": "C/ Teresa Gil, 23, Valladolid",
+   "zip": "47002",
+   "phone": "+34983165672",
+   "email": null,
+   "website": "https://lamonarracha.com/restaurantes-valladolid/",
+   "note": "Japonés con gluten en cocina (tempura, gyozas, soja). Pide la carta «no gluten»: sushi, sashimi y makis que se sirven sin salsa. Di que eres celíaco y pregunta por la contaminación cruzada.",
+   "lat": 41.6502129,
+   "lng": -4.7254326,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:rice-hack-gluten-free-bakery-tokyo",
+   "source": "curated",
+   "name": "RICE HACK Gluten-free Bakery",
+   "address": "5-16-5 Jingumae, Shibuya",
+   "zip": "150-0001",
+   "phone": "+815068743084",
+   "email": null,
+   "website": "https://ondenhouse.jp/bakery",
+   "note": "Obrador de pan y pizza de arroz sin gluten, según el propio local. Casi todo para llevar. Confirma al llegar.",
+   "lat": 35.665867,
+   "lng": 139.706635,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:im-donut-gluten-free-shibuya-tokyo",
+   "source": "curated",
+   "name": "I'm donut? Gluten Free Shibuya",
+   "address": "2-9-1 Shibuya, Shibuya",
+   "zip": "150-0002",
+   "phone": null,
+   "email": null,
+   "website": "https://peaceput.com/en/brand/im-donut-gluten-free/",
+   "note": "Dónuts de harina de arroz, sin trigo y con obrador aparte. El local no garantiza la ausencia total de trazas. Los I'm donut? sin «Gluten Free» en el nombre usan trigo.",
+   "lat": 35.660892,
+   "lng": 139.707596,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:im-donut-gluten-free-vegan-shibuya-tokyo",
+   "source": "curated",
+   "name": "I'm donut? Gluten Free & Vegan Shibuya",
+   "address": "5-53-4 Jingumae, Shibuya",
+   "zip": "150-0001",
+   "phone": null,
+   "email": null,
+   "website": "https://peaceput.com/en/brand/im-donut-gluten-free/",
+   "note": "Dónuts veganos sin trigo, huevo ni leche y con obrador aparte. El local no garantiza la ausencia total de trazas. Los I'm donut? sin «Gluten Free» en el nombre usan trigo.",
+   "lat": 35.661503,
+   "lng": 139.707657,
+   "types": [
+    "Bakery"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:riz-labo-kitchen-tokyo",
+   "source": "curated",
+   "name": "Riz Labo Kitchen",
+   "address": "4-15-2 Jingumae, Shibuya",
+   "zip": "150-0001",
+   "phone": null,
+   "email": null,
+   "website": "https://www.rizlabo.com/",
+   "note": "Tortitas soufflé de harina de arroz sin gluten, según el propio local. Mira los días de apertura en su web y confirma al llegar.",
+   "lat": 35.66848,
+   "lng": 139.711014,
+   "types": [
+    "Cafe"
+   ],
+   "accredited": false,
+   "level": "careful"
+  },
+  {
+   "id": "curated:paricolle-kabukicho-tokyo",
+   "source": "curated",
+   "name": "Paricolle Kabukicho",
+   "address": "2-25-11 Kabukicho, B1F, Shinjuku",
+   "zip": "160-0021",
+   "phone": "+81332320698",
+   "email": null,
+   "website": null,
+   "note": "Todos los ingredientes, condimentos y platos son sin gluten, según el propio local. Solo cenas; confirma cada plato al pedir.",
+   "lat": 35.695324,
+   "lng": 139.70401,
+   "types": [
+    "Restaurant"
    ],
    "accredited": false,
    "level": "careful"
