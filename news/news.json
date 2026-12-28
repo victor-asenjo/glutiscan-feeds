@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T06:47:01.870474Z",
+ "generatedAt": "2026-12-28T13:17:54.823284Z",
  "sources": [
   {
    "id": "celiacos",
@@ -53,6 +53,17 @@
   }
  ],
  "items": [
+  {
+   "id": "celiacos:https://celiacos.org/esta-navidad-colabora-con-el-fondo-de-emergencia-de-aoecs-para-ayudar-a-personas-celiacas-afectadas-por-conflictos-humanitarios/?utm_source=rss&utm_medium=rss&utm_campaign=esta-navidad-colabora-con-el-fondo-de-emergencia-de-aoecs-para-ayudar-a-personas-celiacas-afectadas-por-conflictos-humanitarios",
+   "title": "Esta Navidad colabora con el fondo de emergencia de AOECS, para ayudar a personas celiacas afectadas por conflictos humanitarios",
+   "summary": "AOECS, la Asociación de Sociedades de Celiacos de Europa, renueva su llamamiento a realizar donaciones a su Fondo de Emergencia, con el fin de ayudar a las personas con enfermedad celiaca a acceder a alimentos seguros y sin gluten en zonas…",
+   "url": "https://celiacos.org/esta-navidad-colabora-con-el-fondo-de-emergencia-de-aoecs-para-ayudar-a-personas-celiacas-afectadas-por-conflictos-humanitarios/?utm_source=rss&utm_medium=rss&utm_campaign=esta-navidad-colabora-con-el-fondo-de-emergencia-de-aoecs-para-ayudar-a-personas-celiacas-afectadas-por-conflictos-humanitarios",
+   "source": "FACE (celiacos.org)",
+   "sourceId": "celiacos",
+   "kind": "news",
+   "lang": "es",
+   "publishedAt": "2026-12-28T11:38:50Z"
+  },
   {
    "id": "celiacos:https://celiacos.org/ya-esta-disponible-la-revista-mazorca-86/?utm_source=rss&utm_medium=rss&utm_campaign=ya-esta-disponible-la-revista-mazorca-86",
    "title": "Ya está disponible la revista Mazorca 86",
@@ -228,17 +239,6 @@
    "kind": "news",
    "lang": "it",
    "publishedAt": "2026-11-25T16:38:40Z"
-  },
-  {
-   "id": "celiacos:https://celiacos.org/ya-esta-disponible-el-anexo-de-productos-navidenos-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ya-esta-disponible-el-anexo-de-productos-navidenos-2026",
-   "title": "Ya está disponible el anexo de productos navideños 2026",
-   "summary": "Desde FACE un año más hemos elaborado el anexo de Navidad, con los productos de consumo navideño sin gluten que están a la venta en los diferentes establecimientos. En este anexo se incluyen tanto productos certificados bajo el Sistema de…",
-   "url": "https://celiacos.org/ya-esta-disponible-el-anexo-de-productos-navidenos-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ya-esta-disponible-el-anexo-de-productos-navidenos-2026",
-   "source": "FACE (celiacos.org)",
-   "sourceId": "celiacos",
-   "kind": "news",
-   "lang": "es",
-   "publishedAt": "2026-11-24T10:14:54Z"
   },
   {
    "id": "celiac-foundation:https://celiac.org/2026/11/20/celiac-disease-research-excellence-and-young-investigator-prizes-awarded-at-icds-2026/",

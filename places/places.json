@@ -1,76 +1,76 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T19:48:19Z",
+ "generatedAt": "2026-12-28T12:47:01Z",
  "sources": [
   {
    "name": "Celíacs de Catalunya",
    "url": "https://celiacscatalunya.org/es/establecimientos-acreditados/",
    "id": "celiacscatalunya",
    "count": 548,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "FACE (Federación de Asociaciones de Celíacos de España)",
    "url": "https://celiacos.org/que-hacemos/face-restauracion-sin-gluten/restaurantes-2/",
    "id": "face",
    "count": 33,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "Glutiscan",
    "url": "https://glutiscan.app",
    "id": "curated",
    "count": 59,
-   "updatedAt": "2026-12-27T19:48:19Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "Coeliac UK",
    "url": "https://www.coeliac.org.uk/gluten-free-accredited-venues/",
    "id": "coeliacuk",
    "count": 845,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "Gluten-Free Food Program (GF Finder)",
    "url": "https://gf-finder.com/gluten-free-restaurants/",
    "id": "gffp",
    "count": 21,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "Asociación de Celiacos y Sensibles al Gluten",
    "url": "https://www.asociaciondeceliacos.org/establecimientos/",
    "id": "acsg",
    "count": 6726,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "National Celiac Association",
    "url": "https://nationalceliac.org/restaurants-dining-out/",
    "id": "nca",
    "count": 100,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "Cœliaque Québec",
    "url": "https://www.coeliaque.quebec/fr/manger-a-lexterieur",
    "id": "quebec",
    "count": 3,
-   "updatedAt": "2026-12-27T19:48:19Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "Кухня без глютена",
    "url": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
    "id": "russia",
    "count": 8,
-   "updatedAt": "2026-12-27T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   },
   {
    "name": "ACELBRA Joinville",
    "url": "https://acelbrajoinville.com.br/onde-comer-e-comprar/",
    "id": "joinville",
    "count": 22,
-   "updatedAt": "2026-12-26T12:47:01Z"
+   "updatedAt": "2026-12-28T12:47:01Z"
   }
  ],
  "places": [
@@ -23231,6 +23231,47 @@
    "accredited": true
   },
   {
+   "id": "quebec:4dc4cb7b9687",
+   "source": "quebec",
+   "name": "Cantine Panella sans gluten",
+   "address": "515 rue St-Zotique Est, Montréal",
+   "website": "https://www.panella.ca/",
+   "lat": 45.536639,
+   "lng": -73.607698,
+   "types": [
+    "Bakery",
+    "Restaurant"
+   ],
+   "accredited": true,
+   "phone": "514-236-8658"
+  },
+  {
+   "id": "quebec:986169a6d1a6",
+   "source": "quebec",
+   "name": "Mako Foods",
+   "address": "4200 chemin de la Savane, Saint-Hubert",
+   "website": "http://www.makofoods.ca",
+   "lat": 45.512388,
+   "lng": -73.432626,
+   "types": [
+    "Restaurant"
+   ],
+   "accredited": true,
+   "phone": "514-400-3699"
+  },
+  {
+   "id": "quebec:1acd4c9a9717",
+   "source": "quebec",
+   "name": "Parc Sans Gluten",
+   "address": "4050 Av. du Parc-La Fontaine, Montréal",
+   "website": "https://parcsansgluten.com/",
+   "lat": 45.524407,
+   "lng": -73.572697,
+   "types": [],
+   "accredited": true,
+   "phone": "438-476-0648"
+  },
+  {
    "id": "russia:5c5788ef02e9",
    "source": "russia",
    "name": "NOSUGAR Bakery",
@@ -23335,47 +23376,6 @@
     "Cafe"
    ],
    "accredited": true
-  },
-  {
-   "id": "quebec:4dc4cb7b9687",
-   "source": "quebec",
-   "name": "Cantine Panella sans gluten",
-   "address": "515 rue St-Zotique Est, Montréal",
-   "website": "https://www.panella.ca/",
-   "lat": 45.536639,
-   "lng": -73.607698,
-   "types": [
-    "Bakery",
-    "Restaurant"
-   ],
-   "accredited": true,
-   "phone": "514-236-8658"
-  },
-  {
-   "id": "quebec:986169a6d1a6",
-   "source": "quebec",
-   "name": "Mako Foods",
-   "address": "4200 chemin de la Savane, Saint-Hubert",
-   "website": "http://www.makofoods.ca",
-   "lat": 45.512388,
-   "lng": -73.432626,
-   "types": [
-    "Restaurant"
-   ],
-   "accredited": true,
-   "phone": "514-400-3699"
-  },
-  {
-   "id": "quebec:1acd4c9a9717",
-   "source": "quebec",
-   "name": "Parc Sans Gluten",
-   "address": "4050 Av. du Parc-La Fontaine, Montréal",
-   "website": "https://parcsansgluten.com/",
-   "lat": 45.524407,
-   "lng": -73.572697,
-   "types": [],
-   "accredited": true,
-   "phone": "438-476-0648"
   },
   {
    "id": "acsg:20a",
