@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T06:47:01.327255Z",
+ "generatedAt": "2026-12-30T13:18:07.247910Z",
  "sources": [
   {
    "id": "celiacos",
@@ -21,7 +21,7 @@
    "name": "AIC (Italia)",
    "home": "https://www.celiachia.it/",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "coeliac-uk",
@@ -481,17 +481,6 @@
    "kind": "alert",
    "lang": "en",
    "publishedAt": "2026-09-03T00:00:00Z"
-  },
-  {
-   "id": "aic:https://www.celiachia.it/la-celiachia-a-scuola-le-indicazioni-di-aic-per-linclusione-e-la-sicurezza-alimentare-degli-studenti-celiaci/",
-   "title": "La celiachia a scuola: le indicazioni di AIC per l’inclusione e la sicurezza alimentare degli studenti celiaci",
-   "summary": "Dieta senza glutine, importanza della mensa come luogo di inclusione, educazione alimentare: i consigli dell’Associazione Italiana Celiachia per gli oltre 34mila studenti celiaci, le famiglie e il personale scolastico. Settembre segna il…",
-   "url": "https://www.celiachia.it/la-celiachia-a-scuola-le-indicazioni-di-aic-per-linclusione-e-la-sicurezza-alimentare-degli-studenti-celiaci/",
-   "source": "AIC (Italia)",
-   "sourceId": "aic",
-   "kind": "news",
-   "lang": "it",
-   "publishedAt": "2026-08-31T10:41:43Z"
   }
  ]
 }
