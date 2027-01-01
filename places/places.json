@@ -1,76 +1,76 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T18:47:01Z",
+ "generatedAt": "2027-01-01T18:47:01Z",
  "sources": [
   {
    "name": "Celíacs de Catalunya",
    "url": "https://celiacscatalunya.org/es/establecimientos-acreditados/",
    "id": "celiacscatalunya",
    "count": 548,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "FACE (Federación de Asociaciones de Celíacos de España)",
    "url": "https://celiacos.org/que-hacemos/face-restauracion-sin-gluten/restaurantes-2/",
    "id": "face",
    "count": 33,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "Glutiscan",
    "url": "https://glutiscan.app",
    "id": "curated",
-   "count": 5278,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "count": 5277,
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "Coeliac UK",
    "url": "https://www.coeliac.org.uk/gluten-free-accredited-venues/",
    "id": "coeliacuk",
    "count": 845,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "Gluten-Free Food Program (GF Finder)",
    "url": "https://gf-finder.com/gluten-free-restaurants/",
    "id": "gffp",
    "count": 21,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "Asociación de Celiacos y Sensibles al Gluten",
    "url": "https://www.asociaciondeceliacos.org/establecimientos/",
    "id": "acsg",
    "count": 6726,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "National Celiac Association",
    "url": "https://nationalceliac.org/restaurants-dining-out/",
    "id": "nca",
    "count": 100,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "Cœliaque Québec",
    "url": "https://www.coeliaque.quebec/fr/manger-a-lexterieur",
    "id": "quebec",
    "count": 3,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "Кухня без глютена",
    "url": "https://xn--e1aaaqebhnlbbncvjp7d4d.xn--p1ai/restaurants",
    "id": "russia",
    "count": 8,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   },
   {
    "name": "ACELBRA Joinville",
    "url": "https://acelbrajoinville.com.br/onde-comer-e-comprar/",
    "id": "joinville",
    "count": 22,
-   "updatedAt": "2026-12-31T18:47:01Z"
+   "updatedAt": "2027-01-01T18:47:01Z"
   }
  ],
  "places": [
@@ -1318,7 +1318,7 @@
   {
    "id": "celiacscatalunya:17295",
    "source": "celiacscatalunya",
-   "name": "CARNISSERIA BALASCH Carniceria",
+   "name": "CARNISSERIA BALASCH Carnisseria",
    "address": "c/ Major, 62",
    "zip": "25700",
    "phone": "973103409",
@@ -1352,7 +1352,7 @@
   {
    "id": "celiacscatalunya:17289",
    "source": "celiacscatalunya",
-   "name": "CARNISSERIA GIRBAU VIC (PUNT DE VENTA) Carniceria",
+   "name": "CARNISSERIA GIRBAU VIC (PUNT DE VENDA) Carnisseria",
    "address": "Carrer de Gurb, 29",
    "zip": "08500",
    "phone": "938814338",
@@ -1369,7 +1369,7 @@
   {
    "id": "celiacscatalunya:17287",
    "source": "celiacscatalunya",
-   "name": "CARNISSERIA- XARCUTERIA CASA LEONILA Carniceria",
+   "name": "CARNISSERIA- XARCUTERIA CASA LEONILA Carnisseria",
    "address": "c/ de Sant Blai, 36",
    "zip": "43500",
    "phone": "977441669",
@@ -2780,7 +2780,7 @@
   {
    "id": "celiacscatalunya:17820",
    "source": "celiacscatalunya",
-   "name": "ESTACIÓN HELADOS Heladeria",
+   "name": "ESTACIÓN HELADOS Gelateria",
    "address": "Rambla del Poblenou, 57, 59 local 3",
    "zip": "08005",
    "phone": "606834042",
@@ -3154,7 +3154,7 @@
   {
    "id": "celiacscatalunya:17103",
    "source": "celiacscatalunya",
-   "name": "GELATERIA PALERMO Heladeria",
+   "name": "GELATERIA PALERMO Gelateria",
    "address": "Carrer d'Arcadi Balaguer, 43",
    "zip": "08860",
    "phone": "935315511",
@@ -5985,7 +5985,7 @@
   {
    "id": "celiacscatalunya:16823",
    "source": "celiacscatalunya",
-   "name": "LLAGURT ESPAI GIRONES Heladeria",
+   "name": "LLAGURT ESPAI GIRONES Gelateria",
    "address": "c/ Camí dels Carlins, 10 Planta 1 (CC Espai Gironès)",
    "zip": "17190",
    "phone": "972239012",
@@ -6002,7 +6002,7 @@
   {
    "id": "celiacscatalunya:16821",
    "source": "celiacscatalunya",
-   "name": "LLAGURT MIGDIA Heladeria",
+   "name": "LLAGURT MIGDIA Gelateria",
    "address": "Carrer Migdia, 12 Baixos",
    "zip": "17003",
    "phone": "972 427 827",
@@ -6019,7 +6019,7 @@
   {
    "id": "celiacscatalunya:16819",
    "source": "celiacscatalunya",
-   "name": "LLAGURT PALAMOS Heladeria",
+   "name": "LLAGURT PALAMOS Gelateria",
    "address": "Carrer Major, 61",
    "zip": "17220",
    "phone": "646 934 537",
@@ -6036,15 +6036,15 @@
   {
    "id": "celiacscatalunya:16817",
    "source": "celiacscatalunya",
-   "name": "LLAGURT PLATJA D’ARO Heladeria",
-   "address": "av/ S Aragó, 66",
+   "name": "LLAGURT PLATJA D’ARO Gelateria",
+   "address": "Avinguda Sagaró, 66",
    "zip": "17250",
    "phone": "972396023",
    "email": "gestio@llagurt.cat",
-   "website": "http://www.llagurt.cat",
+   "website": "http://www.llagurt.com",
    "note": null,
-   "lat": 41.821796,
-   "lng": 3.0651328,
+   "lat": 41.8151175,
+   "lng": 3.0645156,
    "types": [
     "Heladería"
    ],
@@ -6053,7 +6053,7 @@
   {
    "id": "celiacscatalunya:16815",
    "source": "celiacscatalunya",
-   "name": "LLAGURT RAMBLA Heladeria",
+   "name": "LLAGURT RAMBLA Gelateria",
    "address": "Carrer de l'Argenteria, 3",
    "zip": "17004",
    "phone": "972 214 127",
@@ -6070,12 +6070,12 @@
   {
    "id": "celiacscatalunya:16813",
    "source": "celiacscatalunya",
-   "name": "LLAGURT SANT ANTONI Heladeria",
-   "address": "pg/ Mundet, 41",
+   "name": "LLAGURT SANT ANTONI Gelateria",
+   "address": "Passeig de Josep Mundet, 41",
    "zip": "17252",
-   "phone": null,
+   "phone": "646 934 537",
    "email": "gestio@llagurt.cat",
-   "website": "http://www.llagurt.cat",
+   "website": "http://www.llagurt.com",
    "note": null,
    "lat": 41.845882,
    "lng": 3.1038959,
@@ -6087,15 +6087,15 @@
   {
    "id": "celiacscatalunya:16811",
    "source": "celiacscatalunya",
-   "name": "LLAGURT SANT FELIU DE GUIXOLS Heladeria",
-   "address": "c/ Juli Garreta, s/n",
+   "name": "LLAGURT SANT FELIU DE GUIXOLS Gelateria",
+   "address": "Rambla d'Antoni Vidal, 6",
    "zip": "17220",
-   "phone": "972320090",
+   "phone": "972 320 090",
    "email": "gestio@llagurt.cat",
-   "website": "http://www.llagurt.cat",
+   "website": "http://www.llagurt.com",
    "note": null,
-   "lat": 41.7800851,
-   "lng": 3.0278443,
+   "lat": 41.7827202,
+   "lng": 3.0236797,
    "types": [
     "Heladería"
    ],
@@ -6697,10 +6697,10 @@
   {
    "id": "celiacscatalunya:16741",
    "source": "celiacscatalunya",
-   "name": "ORXATERIA RIBERA Heladeria",
-   "address": "c/ Galileo, 187",
+   "name": "ORXATERIA RIBERA Gelateria",
+   "address": "Carrer Galileo, 187",
    "zip": "08224",
-   "phone": "937881043",
+   "phone": "937 881 043",
    "email": "info@orxateriaribera.com",
    "website": "http://www.orxateriaribera.com/",
    "note": null,
@@ -7692,7 +7692,7 @@
   {
    "id": "celiacscatalunya:16629",
    "source": "celiacscatalunya",
-   "name": "SA CARNISSERIA Carniceria",
+   "name": "SA CARNISSERIA Carnisseria",
    "address": "Plaça Espanya 12, baixos",
    "zip": "07750",
    "phone": "971374074",
@@ -9256,7 +9256,7 @@
   {
    "id": "celiacscatalunya:18114",
    "source": "celiacscatalunya",
-   "name": "XIXOVIC Heladeria",
+   "name": "XIXOVIC Gelateria",
    "address": "Plaça Major, 26",
    "zip": "08500",
    "phone": "938 860 616",
@@ -123645,24 +123645,6 @@
    "lng": -17.168464,
    "types": [
     "Hotel"
-   ],
-   "accredited": false,
-   "level": "careful"
-  },
-  {
-   "id": "curated:c-0ff5c30fa88a",
-   "source": "curated",
-   "name": "Llagurt",
-   "address": null,
-   "zip": null,
-   "phone": null,
-   "email": null,
-   "website": null,
-   "note": "Yogurt helado - Frozen yogurt.",
-   "lat": 41.815205,
-   "lng": 3.064621,
-   "types": [
-    "Restaurant"
    ],
    "accredited": false,
    "level": "careful"
