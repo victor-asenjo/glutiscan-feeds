@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T19:17:12.851785Z",
+ "generatedAt": "2027-01-02T00:47:01.568913Z",
  "sources": [
   {
    "id": "celiacos",
@@ -42,7 +42,7 @@
    "name": "Food Standards Agency (UK)",
    "home": "https://www.food.gov.uk/news-alerts/search/alerts",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "fda",
@@ -470,17 +470,6 @@
    "kind": "news",
    "lang": "ca",
    "publishedAt": "2026-09-04T11:35:10Z"
-  },
-  {
-   "id": "fsa-uk:https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-41-2026",
-   "title": "Waitrose & Partners recalls Waitrose Rhubarb Crumble because of undeclared oats (gluten)",
-   "summary": "Oats (gluten) This product contains gluten making it a possible health risk for anyone with an allergy or intolerance to oats or gluten, or with coeliac disease.",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-41-2026",
-   "source": "Food Standards Agency (UK)",
-   "sourceId": "fsa-uk",
-   "kind": "alert",
-   "lang": "en",
-   "publishedAt": "2026-09-03T00:00:00Z"
   }
  ]
 }
